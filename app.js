@@ -14,10 +14,13 @@ function fmt(n) {
   if (n >= 10) return String(Math.round(n * 2) / 2);
   return String(Math.round(n * 10) / 10);
 }
+function gfmt(n) { return String(n >= 50 ? Math.round(n / 5) * 5 : Math.round(n)); }
 function amountText(ing, f) {
   if (ing.qty == null) return ing.note || 'לפי הצורך';
   var b = (fmt(ing.qty * f) + ' ' + (ing.unit || '')).trim();
-  return ing.approx ? 'כ-' + b : b;
+  b = ing.approx ? 'כ-' + b : b;
+  if (ing.dens && ing.unit === 'מ״ל') b += ', כ-' + gfmt(ing.qty * f * ing.dens) + ' גרם';
+  return b;
 }
 function totalMin(r) { return (r.prepMin || 0) + (r.cookMin || 0); }
 
