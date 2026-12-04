@@ -6166,5 +6166,590 @@
    "text": "תמונה להמחשה (מאפה גבינה ובצל): Michael Rivera, ויקימדיה, CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Cheese,_onion_and_potato_pastry,_British_Pie_Company,_Savannah.jpg"
   }
+ },
+ {
+  "id": "osta-nix9kkqucionm7tb1kb3",
+  "title": "אטריות אודון מהירות עם שיטאקי",
+  "diet": "פרווה",
+  "meal": "פסטה ואטריות",
+  "tags": [
+   "אטריות",
+   "אודון",
+   "מהיר"
+  ],
+  "baseServings": 4,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "soy",
+      "name": "סויה",
+      "short": "סויה",
+      "qty": 45,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "3 כפות"
+     },
+     {
+      "id": "ss",
+      "name": "סויה מתוקה",
+      "short": "xx",
+      "qty": 15,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "honey",
+      "name": "דבש",
+      "short": "דבש",
+      "qty": 21,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "fs",
+      "name": "רוטב דגים",
+      "short": "xx",
+      "qty": 30,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "gar",
+      "name": "שיני שום",
+      "short": "שום",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 שיניים"
+     },
+     {
+      "id": "gin",
+      "name": "ג׳ינג׳ר טרי",
+      "short": "ג׳ינג׳ר",
+      "qty": 15,
+      "unit": "גרם",
+      "approx": true,
+      "note": "אינץ׳ אחד"
+     },
+     {
+      "id": "go",
+      "name": "בצל ירוק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "4"
+     },
+     {
+      "id": "shi",
+      "name": "פטריות שיטאקי טריות",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי המקור \"5 אינץ׳ כל אחת\", לא ברור"
+     },
+     {
+      "id": "udon",
+      "name": "אטריות אודון טריות",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "2 חבילות, אין משקל במקור"
+     },
+     {
+      "id": "pw",
+      "name": "מי בישול של האטריות (לרוטב)",
+      "short": "xx",
+      "qty": 30,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "2 כפות"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "חותכים את ה{i:gin}, ה{i:gar}, הפטריות והבצל הירוק כמו בסרטון.",
+     "מרתיחים מים לאטריות ומכניסים אליהם את כל המצרכים הטריים.",
+     "מערבבים את כל מצרכי הרוטב בקערה.",
+     "מסננים את האטריות ושומרים 2 כפות ממי הבישול לרוטב.",
+     "מוסיפים את האטריות והירקות לרוטב, מערבבים ומגישים."
+    ]
+   }
+  ],
+  "notes": [
+   "טיפ היוצר: מוסיפים תוספות לפי הטעם. הוא אוהב שמן צ׳ילי ובצל ירוק טרי.",
+   "המתכון באוסטה כתוב באנגלית ותורגם. כמויות בכפות הומרו בקירוב.",
+   "לא צוין זמן בישול האטריות לפי סוג.",
+   "המתכון באוסטה כתוב באנגלית ותורגם לעברית כאן. הכמויות נשארו כפי שבמקור, וערכים שהומרו מסומנים כ-."
+  ],
+  "creator": {
+   "name": "@chefthomasyouell",
+   "url": "https://ostarecipes.com/s/recipes/NIX9kKQucionm7tB1KB3"
+  },
+  "sources": [
+   {
+    "label": "המתכון באוסטה",
+    "url": "https://ostarecipes.com/s/recipes/NIX9kKQucionm7tB1KB3"
+   }
+  ],
+  "prepMin": 15,
+  "cookMin": 10,
+  "intro": "אטריות מהירות להכנה וטעימות מאוד.",
+  "photo": {
+   "src": "photos/osta-nix9kkqucionm7tb1kb3.jpg",
+   "alt": "אטריות אודון מהירות עם שיטאקי"
+  },
+  "photoCredit": {
+   "text": "תמונה מעמוד המתכון באוסטה",
+   "url": "https://ostarecipes.com/s/recipes/NIX9kKQucionm7tB1KB3"
+  }
+ },
+ {
+  "id": "osta-p9834haeylvwrbkhrrch",
+  "title": "פסטה עוף שום ופרמזן בשמנת",
+  "diet": "חלבי",
+  "meal": "פסטה ואטריות",
+  "tags": [
+   "פסטה",
+   "עוף",
+   "שמנת"
+  ],
+  "baseServings": 3,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "chk",
+      "name": "חזה עוף ללא עצמות (מוחלשים קלות לבישול אחיד)",
+      "short": "עוף",
+      "qty": 454,
+      "unit": "גרם",
+      "approx": true,
+      "note": "1 פאונד"
+     },
+     {
+      "id": "salt",
+      "name": "מלח",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     },
+     {
+      "id": "sp1",
+      "name": "פפריקה מעושנת (לעוף)",
+      "short": "xx",
+      "qty": 2.5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "gp1",
+      "name": "אבקת שום (לעוף)",
+      "short": "xx",
+      "qty": 8,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "bp1",
+      "name": "פלפל שחור (לעוף)",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "oil",
+      "name": "שמן (למרינדה)",
+      "short": "xx",
+      "qty": 30,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "ghee",
+      "name": "חמאה מוזרמת או גהי",
+      "short": "xx",
+      "qty": 28,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "but",
+      "name": "חמאה (לרוטב)",
+      "short": "xx",
+      "qty": 14,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "on",
+      "name": "בצל צהוב קטן קצוץ דק",
+      "short": "בצל",
+      "qty": 100,
+      "unit": "גרם",
+      "approx": true,
+      "note": "1 קטן, משקל מוערך"
+     },
+     {
+      "id": "gar",
+      "name": "שום טרי כתוש",
+      "short": "xx",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "flour",
+      "name": "קמח רגיל",
+      "short": "קמח",
+      "qty": 16,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "br",
+      "name": "ציר עוף (או קוביית בוילון ו-360 מ״ל מים)",
+      "short": "ציר עוף",
+      "qty": 360,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כוס וחצי"
+     },
+     {
+      "id": "cr",
+      "name": "שמנת להקצפה לא ממותקת",
+      "short": "שמנת",
+      "qty": 360,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כוס וחצי"
+     },
+     {
+      "id": "sp2",
+      "name": "פפריקה מעושנת (לרוטב)",
+      "short": "xx",
+      "qty": 7,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "cf",
+      "name": "פתיתי צ׳ילי אדום",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "bp2",
+      "name": "פלפל שחור (לרוטב)",
+      "short": "xx",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "gp2",
+      "name": "אבקת שום (לרוטב)",
+      "short": "xx",
+      "qty": 3,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "par",
+      "name": "פטרוזיליה מיובשת",
+      "short": "xx",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "it",
+      "name": "תיבול איטלקי",
+      "short": "xx",
+      "qty": 3,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "parm",
+      "name": "פרמזן טרי מגורד",
+      "short": "פרמזן",
+      "qty": 50,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כוס"
+     },
+     {
+      "id": "pasta",
+      "name": "פסטה לפי הבחירה, מבושלת לפי ההוראות",
+      "short": "פסטה",
+      "qty": 283,
+      "unit": "גרם",
+      "approx": true,
+      "note": "10 אונקיות"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מתבלים את ה{i:chk} במלח, פלפל, אבקת שום ופפריקה מעושנת. מוסיפים שמן ומערבבים לציפוי אחיד. משרים לפחות שעה.",
+     "מחממים מחבת על אש בינונית ומוסיפים גהי. כשהוא חם, מוסיפים את ה{i:chk} ומבשלים 8 עד 10 דקות, הופכים באמצע, עד שהעוף מבושל ובטמפרטורה פנימית של 74 מעלות (במקור 165 פרנהייט). מוציאים, פורסים ומניחים בצד.",
+     "באותה מחבת מוסיפים חמאה. כשהיא נמסה, מוסיפים את ה{i:on} ומטגנים דקה עד שקוף. מוסיפים את השום ומטגנים כ-30 שניות עד ניחוח. מוסיפים את התבלינים (מלח, פלפל, אבקת שום, פפריקה מעושנת, פתיתי צ׳ילי ותיבול איטלקי) ומערבבים.",
+     "מוסיפים את ה{i:flour} ומבשלים דקה. מוסיפים בהדרגה את הציר ומערבבים עד שהרוטב מסמיך. מבשלים על אש בינונית 2 עד 4 דקות. מוסיפים את ה{i:cr} ומקציפים עד שהרוטב מסמיך עוד. מוסיפים את ה{i:parm} ואת הפטרוזיליה ומערבבים היטב.",
+     "מוסיפים את ה{i:pasta} ומניחים מעל את ה{i:chk} הפרוס. מערבבים הכול, ומפזרים עוד {i:parm} אם רוצים."
+    ]
+   }
+  ],
+  "notes": [
+   "המתכון באוסטה כתוב באנגלית ותורגם. כמויות בכפות, כפיות וכוסות הומרו בקירוב.",
+   "המתכון באוסטה כתוב באנגלית ותורגם לעברית כאן. הכמויות נשארו כפי שבמקור, וערכים שהומרו מסומנים כ-."
+  ],
+  "creator": {
+   "name": "@iramsfoodstory",
+   "url": "https://ostarecipes.com/s/recipes/P9834haeYLvWRbKhRRch"
+  },
+  "sources": [
+   {
+    "label": "המתכון באוסטה",
+    "url": "https://ostarecipes.com/s/recipes/P9834haeYLvWRbKhRRch"
+   }
+  ],
+  "prepMin": 20,
+  "cookMin": 20,
+  "photo": {
+   "src": "photos/osta-p9834haeylvwrbkhrrch.jpg",
+   "alt": "פסטה עוף שום ופרמזן בשמנת"
+  },
+  "photoCredit": {
+   "text": "תמונה מעמוד המתכון באוסטה",
+   "url": "https://ostarecipes.com/s/recipes/P9834haeYLvWRbKhRRch"
+  }
+ },
+ {
+  "id": "osta-f6idazhkvbe2w6znnetl",
+  "title": "אטריות צ׳ילי בוטנים ב-10 דקות",
+  "diet": "פרווה",
+  "meal": "פסטה ואטריות",
+  "tags": [
+   "אטריות",
+   "בוטנים",
+   "חריף"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "noodle",
+      "name": "אטריות",
+      "short": "אטריות",
+      "qty": 255,
+      "unit": "גרם",
+      "approx": true,
+      "note": "9 אונקיות"
+     },
+     {
+      "id": "pb",
+      "name": "חמאת בוטנים",
+      "short": "חמאת בוטנים",
+      "qty": 40,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2.5 כפות. בעמוד כתוב גם \"5 כפות\", לא ברור"
+     },
+     {
+      "id": "rpf",
+      "name": "פתיתי פלפל אדום",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "go",
+      "name": "בצל ירוק (לרוטב)",
+      "short": "xx",
+      "qty": 25,
+      "unit": "גרם",
+      "approx": true,
+      "note": "שליש כוס"
+     },
+     {
+      "id": "ses",
+      "name": "שומשום",
+      "short": "xx",
+      "qty": 6,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 כפיות"
+     },
+     {
+      "id": "gar",
+      "name": "שיני שום כתושות",
+      "short": "xx",
+      "qty": 15,
+      "unit": "גרם",
+      "approx": true,
+      "note": "5 שיניים"
+     },
+     {
+      "id": "sug",
+      "name": "סוכר",
+      "short": "xx",
+      "qty": 12,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "cc",
+      "name": "צ׳ילי קריספ",
+      "short": "xx",
+      "qty": 15,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "rv",
+      "name": "חומץ אורז",
+      "short": "xx",
+      "qty": 15,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "soy",
+      "name": "סויה",
+      "short": "xx",
+      "qty": 30,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "cm",
+      "name": "חלב קוקוס",
+      "short": "xx",
+      "qty": 45,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "3 כפות"
+     },
+     {
+      "id": "oil",
+      "name": "שמן אבוקדו",
+      "short": "שמן אבוקדו",
+      "qty": 80,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "שליש כוס"
+     },
+     {
+      "id": "pw",
+      "name": "מי בישול של האטריות",
+      "short": "xx",
+      "qty": 45,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "3 כפות"
+     },
+     {
+      "id": "g1",
+      "name": "בצל ירוק קצוץ (לקישוט)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "g2",
+      "name": "בוטנים קצוצים, מלפפונים בג׳וליאן וצ׳ילי קריספ נוסף (לקישוט)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מבשלים את ה{i:noodle} אל דנטה, שוטפים במים קרים ושומרים מעט ממי הבישול.",
+     "מכניסים את כל המצרכים חוץ מה{i:noodle}, השמן ומי הבישול למחבת קרה.",
+     "מחממים את שמן האבוקדו עד שהוא לוהט מאוד.",
+     "יוצקים בזהירות את השמן הלוהט על מצרכי הרוטב ומערבבים עד לרוטב חלק.",
+     "מוסיפים את ה{i:noodle} ומערבבים עד שהכול מצופה.",
+     "מוסיפים את מי הבישול אם צריך ומערבבים עד שהרוטב מבריק ומשיי.",
+     "מקשטים בבצל ירוק, בוטנים קצוצים, מלפפונים בג׳וליאן ועוד צ׳ילי קריספ."
+    ]
+   }
+  ],
+  "notes": [
+   "כמות חמאת הבוטנים בעמוד לא ברורה: כתוב \"2 1/2 כפות\" וגם \"5 כפות\". בחרתי 2.5 כפות, וצריך לבדוק.",
+   "המתכון באוסטה כתוב באנגלית ותורגם. זמני ההכנה והבישול באוסטה מופיעים כ-0, ולכן הושמטו.",
+   "המתכון באוסטה כתוב באנגלית ותורגם לעברית כאן. הכמויות נשארו כפי שבמקור, וערכים שהומרו מסומנים כ-."
+  ],
+  "creator": {
+   "name": "@thecontrarianmoney",
+   "url": "https://ostarecipes.com/s/recipes/f6idAzhKvbe2W6Znnetl"
+  },
+  "sources": [
+   {
+    "label": "המתכון באוסטה",
+    "url": "https://ostarecipes.com/s/recipes/f6idAzhKvbe2W6Znnetl"
+   }
+  ],
+  "prepMin": 10,
+  "intro": "ארוחת אטריות קרמית וחריפה, מהירה, בעלות נמוכה.",
+  "photo": {
+   "src": "photos/osta-f6idazhkvbe2w6znnetl.jpg",
+   "alt": "אטריות צ׳ילי בוטנים ב-10 דקות"
+  },
+  "photoCredit": {
+   "text": "תמונה מעמוד המתכון באוסטה",
+   "url": "https://ostarecipes.com/s/recipes/f6idAzhKvbe2W6Znnetl"
+  }
  }
 ]
