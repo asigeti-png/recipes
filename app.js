@@ -54,7 +54,7 @@ function renderGallery() {
   if (awakeCleanup) { awakeCleanup(); awakeCleanup = null; }
   document.title = 'המתכונים של אסי';
   var meals = []; recipes.forEach(function (r) { if (r.meal && meals.indexOf(r.meal) < 0) meals.push(r.meal); });
-  app.innerHTML = '<header class="top"><div class="brand"><img src="icons/icon-192.png" alt="" width="52" height="52"><h1>המתכונים של אסי</h1></div><p>כל המתכונים במקום אחד, בגרמים ובמיליליטרים.</p></header>' +
+  app.innerHTML = '<header class="top"><div class="brand"><img src="icons/app-v3-192.png" alt="" width="52" height="52"><h1>המתכונים של אסי</h1></div><p>כל המתכונים במקום אחד, בגרמים ובמיליליטרים.</p></header>' +
     '<input type="search" id="q" placeholder="חיפוש מתכון, מצרך או יוצר" aria-label="חיפוש מתכון, מצרך או יוצר" value="' + esc(filt.q) + '">' +
     '<div class="filters" id="filters"></div><p class="count" id="count"></p><ul class="grid" id="grid"></ul><p class="foot">כמויות בגרמים ובמ״ל. כ- מסמן ערך מקורב.</p>';
   var q = document.getElementById('q');
