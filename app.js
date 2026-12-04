@@ -100,7 +100,7 @@ function addTimers(html) {
       TIME_RE.lastIndex = 0;
       var m = new RegExp(TIME_RE.source).exec(txt); if (!m) return txt;
       var secs = timeSecs(m); if (!secs || secs > 86400) return txt;
-      var clock = /Android/i.test(navigator.userAgent) && !(function () { try { return localStorage.getItem('rb-noclock'); } catch (e) { return null; } })() ? ' <button type="button" class="tbtn tclk" data-secs="' + secs + '" aria-label="פתח טיימר באפליקציית השעון">שעון</button>' : '';
+      var clock = /Android/i.test(navigator.userAgent) && !(function () { try { return localStorage.getItem('rb-noclock'); } catch (e) { return null; } })() ? ' <button type="button" class="tbtn tclk" data-secs="' + secs + '" data-label="' + txt.replace(/"/g, '') + '" aria-label="פתח טיימר באפליקציית השעון">שעון</button>' : '';
       return txt + ' <button type="button" class="tbtn" data-secs="' + secs + '" data-label="' + txt.replace(/"/g, '') + '" aria-label="התחל טיימר ל' + txt.replace(/"/g, '') + '">\u23F1 התחל</button>' + clock;
     });
   }).join('');
@@ -282,7 +282,7 @@ document.addEventListener('click', function (e) {
   if (b.classList.contains('tclk')) { openClock(secs, b.getAttribute('data-label') || fmtT(secs)); return; }
   ensureAudio();
   try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch (e) {}
-  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), end: Date.now() + secs * 1000, label: b.getAttribute('data-label') || fmtT(secs), title: curTitle });
+  startInApp(secs, b.getAttribute('data-label') || fmtT(secs));
   saveTimers(); renderTimers();
 });
 document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
@@ -298,7 +298,9 @@ function toast(msg) {
 }
 function startInApp(secs, label) {
   ensureAudio();
-  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), end: Date.now() + secs * 1000, label: label, title: curTitle });
+  var nowT = Date.now();
+  if (timers.some(function (t) { return !t.done && t.secs === secs && t.title === curTitle && nowT - t.start < 20000; })) return;
+  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), start: Date.now(), secs: secs, end: Date.now() + secs * 1000, label: label, title: curTitle });
   saveTimers(); renderTimers();
 }
 function openClock(secs, label) {
