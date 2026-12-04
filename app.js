@@ -83,8 +83,30 @@ function renderGallery() {
 }
 
 /* ---------- recipe ---------- */
+var curTitle = '';
+var TIME_RE = /(חצי שעה|רבע שעה|שעה וחצי|שעתיים|(\d+(?:[.,]\d+)?)(?:\s*(?:עד|-|\u2013|\u05BE)\s*(\d+(?:[.,]\d+)?))?\s*(דקות|דקה|שעות|שעה|שניות|שנייה|שניה)|(?<![א-ת])שעה(?![א-ת]))/g;
+function timeSecs(m) {
+  var w = m[1];
+  if (w === 'חצי שעה') return 1800; if (w === 'רבע שעה') return 900; if (w === 'שעה וחצי') return 5400; if (w === 'שעתיים') return 7200; if (w === 'שעה') return 3600;
+  var n = parseFloat(String(m[2]).replace(',', '.')), u = m[4];
+  if (u === 'שעה' || u === 'שעות') return Math.round(n * 3600);
+  if (u === 'שניות' || u === 'שנייה' || u === 'שניה') return Math.round(n);
+  return Math.round(n * 60);
+}
+function addTimers(html) {
+  return html.split(/(<[^>]+>)/).map(function (part) {
+    if (part.charAt(0) === '<') return part;
+    return part.replace(TIME_RE, function (txt) {
+      TIME_RE.lastIndex = 0;
+      var m = new RegExp(TIME_RE.source).exec(txt); if (!m) return txt;
+      var secs = timeSecs(m); if (!secs || secs > 86400) return txt;
+      var clock = /Android/i.test(navigator.userAgent) ? ' <button type="button" class="tbtn tclk" data-secs="' + secs + '" aria-label="פתח טיימר באפליקציית השעון">שעון</button>' : '';
+      return txt + ' <button type="button" class="tbtn" data-secs="' + secs + '" data-label="' + txt.replace(/"/g, '') + '" aria-label="התחל טיימר ל' + txt.replace(/"/g, '') + '">\u23F1 התחל</button>' + clock;
+    });
+  }).join('');
+}
 function stepHtml(text, ings, f) {
-  return esc(text).replace(/\{(i|n):([^}]+)\}/g, function (m, kind, val) {
+  var h = esc(text).replace(/\{(i|n):([^}]+)\}/g, function (m, kind, val) {
     if (kind === 'i') {
       var ing = ings[val]; if (!ing) return esc(val);
       return '<span class="inl">' + esc(ing.short || ing.name) + ' <bdi>(' + esc(amountText(ing, f)) + ')</bdi></span>';
@@ -92,10 +114,13 @@ function stepHtml(text, ings, f) {
     var p = val.split('|');
     return '<bdi class="inl-n">' + fmt(parseFloat(p[0]) * f) + ' ' + (p[1] || '') + '</bdi>';
   });
+  return addTimers(h);
 }
+
 function renderRecipe(id) {
   if (awakeCleanup) { awakeCleanup(); awakeCleanup = null; }
   var r = recipes.filter(function (x) { return x.id === id; })[0];
+  curTitle = r ? r.title : '';
   if (!r) { app.innerHTML = '<a class="back" href="#/">← לכל המתכונים</a><p class="empty">המתכון לא נמצא.</p>'; return; }
   document.title = r.title;
   window.scrollTo(0, 0);
@@ -210,3 +235,60 @@ load().then(route);
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 }
+
+/* ---------- timers ---------- */
+var timers = [];
+try { timers = JSON.parse(localStorage.getItem('rb-timers') || '[]').filter(function (t) { return t && t.end; }); } catch (e) { timers = []; }
+var audioCtx = null, ringTimer = null, tbar = null;
+function saveTimers() { try { localStorage.setItem('rb-timers', JSON.stringify(timers)); } catch (e) {} }
+function ensureAudio() {
+  try { var AC = window.AudioContext || window.webkitAudioContext; if (AC && !audioCtx) audioCtx = new AC(); if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume(); } catch (e) {}
+}
+function beep() {
+  try {
+    if (audioCtx) { var o = audioCtx.createOscillator(), g = audioCtx.createGain(); o.type = 'sine'; o.frequency.value = 880; o.connect(g); g.connect(audioCtx.destination); g.gain.setValueAtTime(0.0001, audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.5, audioCtx.currentTime + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.5); o.start(); o.stop(audioCtx.currentTime + 0.55); }
+  } catch (e) {}
+  try { if (navigator.vibrate) navigator.vibrate([400, 150, 400, 150, 400]); } catch (e) {}
+}
+function startRing() { if (ringTimer) return; beep(); var n = 0; ringTimer = setInterval(function () { n++; if (n > 40 || !timers.some(function (t) { return t.done; })) { stopRing(); return; } beep(); }, 2500); }
+function stopRing() { if (ringTimer) { clearInterval(ringTimer); ringTimer = null; } }
+function fmtT(s) { s = Math.max(0, s); var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+function notify(t) {
+  try {
+    if ('Notification' in window && Notification.permission === 'granted') {
+      if (navigator.serviceWorker && navigator.serviceWorker.ready) navigator.serviceWorker.ready.then(function (reg) { reg.showNotification('הטיימר הסתיים', { body: t.label + (t.title ? ' · ' + t.title : ''), vibrate: [300, 100, 300], tag: 'timer-' + t.id }); });
+      else new Notification('הטיימר הסתיים', { body: t.label });
+    }
+  } catch (e) {}
+}
+function renderTimers() {
+  if (!tbar) { tbar = document.createElement('div'); tbar.id = 'tbar'; tbar.setAttribute('role', 'region'); tbar.setAttribute('aria-label', 'טיימרים'); document.body.appendChild(tbar);
+    tbar.addEventListener('click', function (e) { var b = e.target.closest('[data-tid]'); if (!b) return; var id = +b.getAttribute('data-tid'); timers = timers.filter(function (t) { return t.id !== id; }); saveTimers(); renderTimers(); }); }
+  tbar.hidden = !timers.length;
+  tbar.innerHTML = timers.map(function (t) {
+    var left = Math.round((t.end - Date.now()) / 1000);
+    return '<div class="trow' + (t.done ? ' done' : '') + '"><span class="tl">' + esc(t.label) + (t.title ? ' <small>' + esc(t.title) + '</small>' : '') + '</span><bdi class="tt">' + (t.done ? 'הסתיים' : fmtT(left)) + '</bdi><button type="button" class="tx" data-tid="' + t.id + '" aria-label="' + (t.done ? 'סגור' : 'בטל טיימר') + '">' + (t.done ? 'סגור' : 'בטל') + '</button></div>';
+  }).join('');
+}
+function tick() {
+  var now = Date.now(), fired = false;
+  timers.forEach(function (t) { if (!t.done && t.end <= now) { t.done = true; fired = true; notify(t); } });
+  if (fired) { saveTimers(); startRing(); }
+  if (timers.length) renderTimers();
+}
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.tbtn'); if (!b) return;
+  var secs = +b.getAttribute('data-secs');
+  if (b.classList.contains('tclk')) {
+    var lab = encodeURIComponent((curTitle || 'מתכון').slice(0, 40));
+    location.href = 'intent:#Intent;action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH=' + secs + ';S.android.intent.extra.alarm.MESSAGE=' + lab + ';B.android.intent.extra.alarm.SKIP_UI=true;end';
+    return;
+  }
+  ensureAudio();
+  try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch (e) {}
+  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), end: Date.now() + secs * 1000, label: b.getAttribute('data-label') || fmtT(secs), title: curTitle });
+  saveTimers(); renderTimers();
+});
+document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
+setInterval(tick, 500);
+renderTimers();
