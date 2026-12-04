@@ -3380,5 +3380,306 @@
    "text": "תמונה מעמוד המתכון באוסטה",
    "url": "https://ostarecipes.com/s/recipes/vXpZW9kVGG4D3m3YDa6J"
   }
+ },
+ {
+  "id": "ig-dfwx2tdohf7",
+  "title": "צ׳ילי קריספ ביתי",
+  "diet": "פרווה",
+  "meal": "רטבים וממרחים",
+  "tags": [
+   "צ׳ילי",
+   "רוטב",
+   "חריף"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "chili",
+      "name": "צ׳ילי גרוס",
+      "short": "צ׳ילי",
+      "qty": 5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "pap",
+      "name": "פפריקה מתוקה",
+      "short": "פפריקה",
+      "qty": 7,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "sesame",
+      "name": "שומשום",
+      "short": "שומשום",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "oil",
+      "name": "שמן",
+      "short": "שמן",
+      "qty": 150,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "sugar",
+      "name": "סוכר",
+      "short": "סוכר",
+      "qty": 12,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "salt",
+      "name": "מלח",
+      "short": "מלח",
+      "qty": 3,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "pn",
+      "name": "בוטנים מטוגנים",
+      "short": "בוטנים",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "on",
+      "name": "בצל מטוגן",
+      "short": "בצל",
+      "qty": 10,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 כפות"
+     },
+     {
+      "id": "gar",
+      "name": "שום מטוגן",
+      "short": "שום",
+      "qty": 16,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 כפות"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "שמים בקערה את ה{i:chili} הגרוס, ה{i:pap} וה{i:sesame}.",
+     "מחממים את ה{i:oil} עד שהוא רותח ושופכים על התבלינים. מערבבים.",
+     "מוסיפים את ה{i:sugar} וה{i:salt} ומערבבים.",
+     "מוסיפים את ה{i:pn}, ה{i:on} וה{i:gar} ומערבבים.",
+     "מעבירים לצנצנת ונותנים להתקרר לפני שמכניסים למקרר."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור הכמויות בכפות ובכפיות, וכאן הומרו לגרמים בקירוב.",
+   "היוצר לא כותב כמה זמן הרוטב מחזיק במקרר (גם שואלים בתגובות)."
+  ],
+  "creator": {
+   "name": "@ohav.turtle",
+   "url": "https://www.instagram.com/ohav.turtle/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DfwX2tDOHF7/"
+   }
+  ],
+  "prepMin": 5,
+  "cookMin": 5,
+  "intro": "צ׳ילי קריספ שאפשר לאכול פשוט עם הכול.",
+  "photo": {
+   "src": "photos/ig-dfwx2tdohf7.jpg",
+   "alt": "צ׳ילי קריספ ביתי"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DfwX2tDOHF7/"
+  }
+ },
+ {
+  "id": "ig-daxce5esvuw",
+  "title": "טבעות בצל פריכות",
+  "diet": "פרווה",
+  "meal": "חטיפים וצד",
+  "tags": [
+   "בצל",
+   "טיגון",
+   "חטיף"
+  ],
+  "baseServings": 4,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "onion",
+      "name": "בצל לבן גדול",
+      "short": "בצל",
+      "qty": 400,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 בצלים גדולים, כ-200 גרם כל אחד"
+     },
+     {
+      "id": "soda",
+      "name": "סודה קרה",
+      "short": "סודה",
+      "qty": 300,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כוס ורבע"
+     },
+     {
+      "id": "white",
+      "name": "חלבון ביצה",
+      "short": "חלבון",
+      "qty": 30,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חלבון אחד"
+     },
+     {
+      "id": "flour",
+      "name": "קמח לבן",
+      "short": "קמח",
+      "qty": 125,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כוס"
+     },
+     {
+      "id": "corn",
+      "name": "קורנפלור",
+      "short": "קורנפלור",
+      "qty": 65,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כוס"
+     },
+     {
+      "id": "salt",
+      "name": "מלח",
+      "short": "מלח",
+      "qty": 6,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "bp",
+      "name": "אבקת אפייה",
+      "short": "אבקת אפייה",
+      "qty": 4,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "gp",
+      "name": "אבקת שום",
+      "short": "אבקת שום",
+      "qty": 1.5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "bpep",
+      "name": "פלפל שחור",
+      "short": "פלפל שחור",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "pap",
+      "name": "פפריקה מתוקה",
+      "short": "פפריקה",
+      "qty": 1.5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "dred",
+      "name": "קמח לטבילה (בקערה נפרדת)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "oil",
+      "name": "שמן לטיגון",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "חותכים את ה{i:onion} לטבעות עבות ומשרים במי קרח 10 דקות.",
+     "בינתיים מערבבים את ה{i:soda} ואת ה{i:white}.",
+     "בקערה נוספת מערבבים את ה{i:flour}, ה{i:corn} והתבלינים, וטורפים תוך כדי שיוצקים פנימה את תערובת ה{i:soda} וה{i:white}.",
+     "מרתיחים שמן.",
+     "טובלים את טבעות ה{i:onion} ב{i:flour}, מכניסים לבלילה ומנערים מעט כדי שהעודפים ירדו.",
+     "מטגנים עד שמזהיבים."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור הכמויות בכוסות ובכפיות, והומרו לגרמים בקירוב. משקל הבצל הוא הערכה.",
+   "לא צוינו זמן או טמפרטורת טיגון, וכמה מנות יוצאות."
+  ],
+  "creator": {
+   "name": "@nitzanaharon",
+   "url": "https://www.instagram.com/nitzanaharon/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DaxcE5esVUW/"
+   }
+  ],
+  "prepMin": 20,
+  "cookMin": 10,
+  "photo": {
+   "src": "photos/ig-daxce5esvuw.jpg",
+   "alt": "טבעות בצל פריכות"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DaxcE5esVUW/"
+  }
  }
 ]
