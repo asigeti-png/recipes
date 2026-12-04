@@ -4574,5 +4574,555 @@
    "text": "תמונה מהרילס באינסטגרם",
    "url": "https://www.instagram.com/reel/DBjbMSTOGib/"
   }
+ },
+ {
+  "id": "ig-drsq7npdglp",
+  "title": "דג בקרום מלח בסגנון תאילנדי",
+  "diet": "פרווה",
+  "meal": "מנות עיקריות",
+  "tags": [
+   "דג",
+   "תאילנדי",
+   "קרום מלח"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "fish",
+      "name": "דג שלם (בר ים, לברק או דניס)",
+      "short": "דג",
+      "qty": 1000,
+      "unit": "גרם",
+      "approx": false,
+      "note": "קילו"
+     },
+     {
+      "id": "white",
+      "name": "חלבוני ביצה",
+      "short": "חלבוני ביצה",
+      "qty": 90,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 חלבונים, כ-30 גרם כל אחד"
+     },
+     {
+      "id": "salt",
+      "name": "מלח גס",
+      "short": "מלח גס",
+      "qty": 2000,
+      "unit": "גרם",
+      "approx": false,
+      "note": "2 ק״ג"
+     },
+     {
+      "id": "lg",
+      "name": "גבעולי למון גראס, מעוכים וחתוכים",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "3 גבעולים"
+     },
+     {
+      "id": "gal",
+      "name": "פרוסות גלנגל (למילוי)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "5 פרוסות"
+     },
+     {
+      "id": "kaf",
+      "name": "עלי קפיר ליים",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "6 עלים"
+     },
+     {
+      "id": "pan",
+      "name": "עלי פנדן",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "1 עד 2 עלים"
+     },
+     {
+      "id": "noodle",
+      "name": "אטריות אורז דקות (לצלחות)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "herbs",
+      "name": "בזיל תאילנדי, נענע, כוסברה, צ׳ילי פרוס וחסה לאליק (לצלחות)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "gal2",
+      "name": "פרוסות גלנגל (לרוטב)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "3 פרוסות"
+     },
+     {
+      "id": "chili",
+      "name": "צ׳ילי תאילנדי ירוק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "2 עד 3"
+     },
+     {
+      "id": "lime",
+      "name": "מיץ ליים",
+      "short": "מיץ ליים",
+      "qty": 45,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "3 כפות"
+     },
+     {
+      "id": "fs",
+      "name": "רוטב דגים",
+      "short": "רוטב דגים",
+      "qty": 45,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "3 כפות"
+     },
+     {
+      "id": "tam",
+      "name": "תמרינדי",
+      "short": "תמרינדי",
+      "qty": 27,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף וחצי"
+     },
+     {
+      "id": "ps",
+      "name": "סוכר דקלים",
+      "short": "סוכר דקלים",
+      "qty": 12,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": "הדג",
+    "steps": [
+     "מנגבים היטב וממלאים את חלל הבטן בלמון גראס, בגלנגל, בקפיר ליים ובעלי פנדן.",
+     "מערבבים בקערה את חלבוני הביצה עם המלח הגס עד שמתקבלת משחה סמיכה.",
+     "מניחים שכבה של {i:salt} בתבנית עם נייר אפייה, מניחים עליה את הדג ומכסים אותו במלח מכל הצדדים.",
+     "אופים בתנור שחומם ל-220 מעלות, 25 דקות לכל קילו דג."
+    ]
+   },
+   {
+    "title": "הרוטב",
+    "steps": [
+     "בזמן שהדג בתנור, כותשים במכתש את הגלנגל, הצ׳ילי הירוק, הליים, רוטב הדגים, ה{i:tam} וסוכר הדקלים עד לרוטב אחיד."
+    ]
+   },
+   {
+    "title": "הגשה",
+    "steps": [
+     "מוציאים את הדג, שוברים את מעטפת המלח ומסירים את העור.",
+     "בצלחת שמים אטריות אורז דקות, בזיל תאילנדי, חסה לאליק, נענע, כוסברה וצ׳ילי. מוסיפים את חתיכות הדג ואת הרוטב."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור הכמויות לרוטב בכפות והומרו לגרמים ולמילליטרים בקירוב. כמה מנות יוצאות לא צוין."
+  ],
+  "creator": {
+   "name": "@nadavgeller",
+   "url": "https://www.instagram.com/nadavgeller/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DRSQ7npDGlP/"
+   }
+  ],
+  "prepMin": 20,
+  "cookMin": 25,
+  "intro": "דג שלם אפוי בקרום מלח עם עשבי תיבול תאילנדיים, מוגש עם אטריות אורז ורוטב חריף. מתכון מסדנת בישול.",
+  "photo": {
+   "src": "photos/ig-drsq7npdglp.jpg",
+   "alt": "דג בקרום מלח בסגנון תאילנדי"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DRSQ7npDGlP/"
+  }
+ },
+ {
+  "id": "ig-doomlesja3t",
+  "title": "אניילוטי בטטה וריקוטה בחמאת מרווה",
+  "diet": "חלבי",
+  "meal": "פסטה ואטריות",
+  "tags": [
+   "פסטה",
+   "ריקוטה",
+   "בטטה"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "flour",
+      "name": "קמח 00",
+      "short": "קמח",
+      "qty": 250,
+      "unit": "גרם",
+      "approx": false,
+      "note": "לבצק"
+     },
+     {
+      "id": "yolk",
+      "name": "חלמונים",
+      "short": "חלמונים",
+      "qty": 170,
+      "unit": "גרם",
+      "approx": true,
+      "note": "10 חלמונים, כ-17 גרם כל אחד"
+     },
+     {
+      "id": "oil",
+      "name": "שמן זית",
+      "short": "xx",
+      "qty": 5,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "salt",
+      "name": "קמצוץ מלח",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "sp",
+      "name": "בטטות",
+      "short": "בטטות",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "4 בטטות, אין משקל במקור"
+     },
+     {
+      "id": "csalt",
+      "name": "מלח גס ועשבי תיבול (מרווה, רוזמרין וטימין), לצלייה",
+      "short": "xx",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "ric",
+      "name": "ריקוטה",
+      "short": "ריקוטה",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "lem",
+      "name": "גרידה מלימון אחד",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "van",
+      "name": "מקל וניל",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "1"
+     },
+     {
+      "id": "nut",
+      "name": "קמצוץ אגוז מוסקט",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "bb",
+      "name": "חמאה חומה",
+      "short": "חמאה חומה",
+      "qty": 100,
+      "unit": "גרם",
+      "approx": false,
+      "note": "למילוי"
+     },
+     {
+      "id": "fb",
+      "name": "חמאה (למחבת)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "sage",
+      "name": "מרווה",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "lj",
+      "name": "מעט מיץ לימון וגרידת לימון (לסיום)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "hz",
+      "name": "אגוזי לוז שבורים (להגשה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "טיפה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": "הבצק",
+    "steps": [
+     "לשים את ה{i:flour}, ה{i:yolk}, שמן הזית והמלח היטב, עד לבצק אחיד ומגובש. עוטפים בניילון נצמד ומכניסים 15 דקות למקרר."
+    ]
+   },
+   {
+    "title": "המילוי",
+    "steps": [
+     "צולים את הבטטות בתנור ב-200 מעלות על שכבה דקה של מלח גס ועשבי תיבול. אחרי שהן התרככו מקלפים ומועכים.",
+     "מוסיפים לבטטה המעוכה את ה{i:ric}, גרידת הלימון, מקל הוניל, האגוז מוסקט והחמאה החומה, ומערבבים."
+    ]
+   },
+   {
+    "title": "הרכבה",
+    "steps": [
+     "ממלאים את הפסטה בצורת אניילוטי ומבשלים במים עד שהיא מוכנה (כ-2 דקות בישול).",
+     "מוציאים למחבת עם חמאה, מרווה, מעט מיץ לימון וגרידת לימון. מערבבים עם טיפה ממי הבישול של הפסטה.",
+     "בהגשה מפזרים אגוזי לוז שבורים."
+    ]
+   }
+  ],
+  "notes": [
+   "המתכון לא מציין את משקל הבטטות, כמה מנות יוצאות או טמפרטורה לבישול הבטטות מעבר ל-200 מעלות."
+  ],
+  "creator": {
+   "name": "@roee_dahan",
+   "url": "https://www.instagram.com/roee_dahan/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DOoMLEsjA3T/"
+   }
+  ],
+  "prepMin": 60,
+  "cookMin": 10,
+  "intro": "פסטה ממולאת ממסעדת מישלן, מהמתכון של עומר אדלר.",
+  "photo": {
+   "src": "photos/ig-doomlesja3t.jpg",
+   "alt": "אניילוטי בטטה וריקוטה בחמאת מרווה"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DOoMLEsjA3T/"
+  }
+ },
+ {
+  "id": "ig-dd0wx1sx46",
+  "title": "רוטב ירוק בחמאה חומה (לדג בחמאה)",
+  "diet": "חלבי",
+  "meal": "רטבים וממרחים",
+  "tags": [
+   "רוטב",
+   "חמאה חומה",
+   "ירוקים"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "butter",
+      "name": "חמאה",
+      "short": "חמאה",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "spin",
+      "name": "תרד",
+      "short": "תרד",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "2 חופנים"
+     },
+     {
+      "id": "cil",
+      "name": "כוסברה",
+      "short": "כוסברה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חופן"
+     },
+     {
+      "id": "par",
+      "name": "פטרוזיליה",
+      "short": "פטרוזיליה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חופן"
+     },
+     {
+      "id": "ore",
+      "name": "עלי אורגנו",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "מעט"
+     },
+     {
+      "id": "thy",
+      "name": "עלי טימין",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "מעט"
+     },
+     {
+      "id": "lz",
+      "name": "גרידה מלימון שלם",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "lj",
+      "name": "מיץ מחצי לימון",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "water",
+      "name": "מים רותחים",
+      "short": "מים",
+      "qty": 60,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "רבע כוס"
+     },
+     {
+      "id": "salt",
+      "name": "מלח",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "משחימים את ה{i:butter} עד לקבלת חמאה חומה (Beurre Noisette) עם ארומה אגוזית.",
+     "חולטים את כל הירוקים ב{i:water} רותחים למשך כמה שניות בלבד (5 עד 6, ולא 15 כמו שנאמר בסרטון), מעבירים למי קרח וסוחטים היטב.",
+     "קוצצים את הירוקים גס ומעבירים לבלנדר.",
+     "מוסיפים גרידת לימון, מיץ לימון, מלח ורבע כוס {i:water} רותחים (60 מ״ל).",
+     "מוסיפים את ה{i:butter} החומה וטוחנים בעוצמה גבוהה עד לקבלת רוטב ירוק, חלק ואחיד.",
+     "טועמים ומתקנים מלח ולימון לפי הצורך."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור זה רק הרוטב מתוך מתכון של דג שמבושל בחמאה בטמפרטורה נמוכה, עד טמפרטורה פנימית של 50 עד 55 מעלות. סוג הדג והכמויות לא צוינו בכתובית, ולכן לא נכללו כאן.",
+   "כמויות הירקות במקור הן חופנים בלבד."
+  ],
+  "creator": {
+   "name": "@roee_dahan",
+   "url": "https://www.instagram.com/roee_dahan/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/Dd0wX1Sx46-/"
+   }
+  ],
+  "prepMin": 15,
+  "cookMin": 5,
+  "intro": "רוטב ירוק חלק מחמאה חומה וירוקים. ילך מעולה על דג, ירקות בתנור, פסטה או ניוקי.",
+  "photo": {
+   "src": "photos/ig-dd0wx1sx46.jpg",
+   "alt": "רוטב ירוק בחמאה חומה (לדג בחמאה)"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/Dd0wX1Sx46-/"
+  }
  }
 ]
