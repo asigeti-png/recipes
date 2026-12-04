@@ -266,11 +266,11 @@ function notify(t) {
 }
 function renderTimers() {
   if (!tbar) { tbar = document.createElement('div'); tbar.id = 'tbar'; tbar.setAttribute('role', 'region'); tbar.setAttribute('aria-label', 'טיימרים'); document.body.appendChild(tbar);
-    tbar.addEventListener('click', function (e) { var b = e.target.closest('[data-tid]'); if (!b) return; var id = +b.getAttribute('data-tid'); timers = timers.filter(function (t) { return t.id !== id; }); saveTimers(); renderTimers(); }); }
+    tbar.addEventListener('click', function (e) { var b = e.target.closest('[data-tid]'); if (!b) { var row = e.target.closest('.trow'); if (row) { var tt = timers.filter(function (x) { return x.id === +row.getAttribute('data-rid'); })[0]; if (tt) jumpToTimer(tt); } return; } var id = +b.getAttribute('data-tid'); timers = timers.filter(function (t) { return t.id !== id; }); saveTimers(); renderTimers(); }); }
   tbar.hidden = !timers.length;
   tbar.innerHTML = timers.map(function (t) {
     var left = Math.round((t.end - Date.now()) / 1000);
-    return '<div class="trow' + (t.done ? ' done' : '') + '"><span class="tl">' + esc(t.label) + (t.title ? ' <small>' + esc(t.title) + '</small>' : '') + '</span><bdi class="tt">' + (t.done ? 'הסתיים' : fmtT(left)) + '</bdi><button type="button" class="tx" data-tid="' + t.id + '" aria-label="' + (t.done ? 'סגור' : 'בטל טיימר') + '">' + (t.done ? 'סגור' : 'בטל') + '</button></div>';
+    return '<div class="trow' + (t.done ? ' done' : '') + '" data-rid="' + t.id + '" role="link" tabindex="0" aria-label="עבור לשלב במתכון"><span class="tl">' + esc(t.label) + (t.title ? ' <small>' + esc(t.title) + '</small>' : '') + '</span><bdi class="tt">' + (t.done ? 'הסתיים' : fmtT(left)) + '</bdi><button type="button" class="tx" data-tid="' + t.id + '" aria-label="' + (t.done ? 'סגור' : 'בטל טיימר') + '">' + (t.done ? 'סגור' : 'בטל') + '</button></div>';
   }).join('');
 }
 function tick() {
@@ -285,7 +285,7 @@ document.addEventListener('click', function (e) {
   if (b.classList.contains('tclk')) { openClock(secs, b.getAttribute('data-label') || fmtT(secs)); return; }
   ensureAudio();
   try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch (e) {}
-  startInApp(secs, b.getAttribute('data-label') || fmtT(secs));
+  var li = b.closest('li'); startInApp(secs, b.getAttribute('data-label') || fmtT(secs), li ? +li.getAttribute('value') : 0);
   saveTimers(); renderTimers();
 });
 document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
@@ -299,12 +299,19 @@ function toast(msg) {
   if (!t) { t = document.createElement('div'); t.id = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
   t.textContent = msg; t.hidden = false; clearTimeout(toast._h); toast._h = setTimeout(function () { t.hidden = true; }, 6000);
 }
-function startInApp(secs, label) {
+function curRid() { var m = location.hash.match(/^#\/r\/([^/?]+)/); return m ? decodeURIComponent(m[1]) : ''; }
+function startInApp(secs, label, step) {
   ensureAudio();
   var nowT = Date.now();
   if (timers.some(function (t) { return !t.done && t.secs === secs && t.title === curTitle && nowT - t.start < 20000; })) return;
-  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), start: Date.now(), secs: secs, end: Date.now() + secs * 1000, label: label, title: curTitle });
+  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), start: Date.now(), secs: secs, end: Date.now() + secs * 1000, label: label, title: curTitle, rid: curRid(), step: step || 0 });
   saveTimers(); renderTimers();
+}
+function jumpToTimer(t) {
+  var rid = t.rid || ((recipes.filter(function (x) { return x.title === t.title; })[0] || {}).id);
+  if (!rid) return;
+  var go = function () { var lis = document.querySelectorAll('ol.steps li'); var el = null; for (var i = 0; i < lis.length; i++) if (+lis[i].getAttribute('value') === t.step) el = lis[i]; if (!el) { var bs = document.querySelectorAll('.tbtn:not(.tclk)'); for (var j = 0; j < bs.length; j++) if (+bs[j].getAttribute('data-secs') === t.secs) { el = bs[j].closest('li'); break; } } if (!el) return; el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(function () { el.classList.remove('flash'); }, 2600); };
+  if (curRid() !== rid) { location.hash = '#/r/' + encodeURIComponent(rid); setTimeout(go, 350); } else go();
 }
 function openClock(secs, label) {
   if (clockBusy) return; clockBusy = true;
