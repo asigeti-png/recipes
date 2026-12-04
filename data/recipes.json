@@ -115,7 +115,8 @@
       "unit": "מ״ל",
       "short": "חלב",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.03
      },
      {
       "id": "g_honey",
@@ -711,7 +712,8 @@
       "qty": 350,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 1.0
      },
      {
       "id": "yeast",
@@ -747,7 +749,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף, המרה מקורבת"
+      "note": "כף, המרה מקורבת",
+      "dens": 0.92
      },
      {
       "id": "salt",
@@ -840,7 +843,8 @@
       "qty": 640,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 2/3 כוסות"
+      "note": "2 2/3 כוסות",
+      "dens": 1.0
      },
      {
       "id": "sugar",
@@ -1003,7 +1007,8 @@
       "qty": 80,
       "unit": "מ״ל",
       "approx": true,
-      "note": "0.33 כוס, המרה מקורבת"
+      "note": "0.33 כוס, המרה מקורבת",
+      "dens": 0.92
      },
      {
       "id": "water",
@@ -1012,7 +1017,8 @@
       "qty": 500,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 1.0
      },
      {
       "id": "salt",
@@ -1117,7 +1123,8 @@
       "qty": 300,
       "unit": "מ״ל",
       "approx": false,
-      "note": "כוס ורבע"
+      "note": "כוס ורבע",
+      "dens": 1.0
      },
      {
       "id": "sugar",
@@ -1153,7 +1160,8 @@
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כפית, המרה מקורבת"
+      "note": "כפית, המרה מקורבת",
+      "dens": 0.92
      }
     ]
    }
@@ -1243,7 +1251,8 @@
       "qty": 120,
       "unit": "מ״ל",
       "approx": true,
-      "note": "חצי כוס, המרה מקורבת"
+      "note": "חצי כוס, המרה מקורבת",
+      "dens": 1.0
      }
     ]
    }
@@ -1474,7 +1483,8 @@
       "qty": 60,
       "unit": "מ״ל",
       "approx": true,
-      "note": "רבע כוס, המרה מקורבת, לבצק"
+      "note": "רבע כוס, המרה מקורבת, לבצק",
+      "dens": 0.92
      },
      {
       "id": "salt",
@@ -1797,7 +1807,8 @@
       "qty": 250,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 1.0
      },
      {
       "id": "eggs",
@@ -1956,7 +1967,8 @@
       "qty": 60,
       "unit": "מ״ל",
       "approx": true,
-      "note": "רבע כוס, המרה מקורבת"
+      "note": "רבע כוס, המרה מקורבת",
+      "dens": 0.92
      },
      {
       "id": "oj",
@@ -1965,7 +1977,8 @@
       "qty": 120,
       "unit": "מ״ל",
       "approx": true,
-      "note": "חצי כוס, המרה מקורבת"
+      "note": "חצי כוס, המרה מקורבת",
+      "dens": 1.04
      },
      {
       "id": "fill",
@@ -2065,7 +2078,8 @@
       "qty": 150,
       "unit": "מ״ל",
       "approx": false,
-      "note": "לבצק, מים קרים לא מספיק"
+      "note": "לבצק, מים קרים לא מספיק",
+      "dens": 1.0
      },
      {
       "id": "butter",
@@ -2288,7 +2302,8 @@
       "qty": 300,
       "unit": "מ״ל",
       "approx": false,
-      "note": "1.25 כוסות"
+      "note": "1.25 כוסות",
+      "dens": 1.0
      },
      {
       "id": "butter",
@@ -2423,7 +2438,8 @@
       "qty": 125,
       "unit": "מ״ל",
       "approx": false,
-      "note": "בבלילה; החצי השני לציפוי"
+      "note": "בבלילה; החצי השני לציפוי",
+      "dens": 1.0
      },
      {
       "id": "choc",
@@ -2468,7 +2484,8 @@
       "qty": 125,
       "unit": "מ״ל",
       "approx": false,
-      "note": "לציפוי"
+      "note": "לציפוי",
+      "dens": 1.0
      },
      {
       "id": "pc",
@@ -2574,7 +2591,8 @@
       "qty": 360,
       "unit": "מ״ל",
       "approx": false,
-      "note": "כוס וחצי"
+      "note": "כוס וחצי",
+      "dens": 1.03
      },
      {
       "id": "butter",
@@ -2682,7 +2700,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": false,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 1.03
      }
     ]
    }
@@ -2822,7 +2841,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף, המרה מקורבת"
+      "note": "כף, המרה מקורבת",
+      "dens": 0.92
      },
      {
       "id": "pasta",
@@ -3011,7 +3031,8 @@
       "qty": 200,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 0.97
      },
      {
       "id": "choc",
@@ -3430,7 +3451,8 @@
       "qty": 150,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 0.92
      },
      {
       "id": "sugar",
@@ -3549,7 +3571,8 @@
       "qty": 300,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כוס ורבע"
+      "note": "כוס ורבע",
+      "dens": 1.0
      },
      {
       "id": "white",
@@ -3739,7 +3762,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.1
      },
      {
       "id": "coffee",
@@ -3848,7 +3872,8 @@
       "qty": 250,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 1.0
      },
      {
       "id": "eggs",
@@ -4109,7 +4134,8 @@
       "qty": 60,
       "unit": "מ״ל",
       "approx": true,
-      "note": "4 כפות"
+      "note": "4 כפות",
+      "dens": 0.92
      },
      {
       "id": "onion",
@@ -4181,7 +4207,8 @@
       "qty": 720,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כוסות"
+      "note": "3 כוסות",
+      "dens": 1.0
      },
      {
       "id": "pine",
@@ -4235,7 +4262,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 0.92
      },
      {
       "id": "thyme",
@@ -4424,7 +4452,8 @@
       "qty": 240,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כוס"
+      "note": "כוס",
+      "dens": 0.92
      },
      {
       "id": "chili",
@@ -4696,7 +4725,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 1.04
      },
      {
       "id": "fs",
@@ -4705,7 +4735,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 1.2
      },
      {
       "id": "tam",
@@ -4817,7 +4848,8 @@
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כפית"
+      "note": "כפית",
+      "dens": 0.92
      },
      {
       "id": "salt",
@@ -5072,7 +5104,8 @@
       "qty": 60,
       "unit": "מ״ל",
       "approx": true,
-      "note": "רבע כוס"
+      "note": "רבע כוס",
+      "dens": 1.0
      },
      {
       "id": "salt",
@@ -5237,7 +5270,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.15
      },
      {
       "id": "so",
@@ -5246,7 +5280,8 @@
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כפית"
+      "note": "כפית",
+      "dens": 0.92
      },
      {
       "id": "co",
@@ -5255,7 +5290,8 @@
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כפית"
+      "note": "כפית",
+      "dens": 0.92
      },
      {
       "id": "bp",
@@ -5273,7 +5309,8 @@
       "qty": 240,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כוס"
+      "note": "כוס",
+      "dens": 1.0
      },
      {
       "id": "s1",
@@ -5625,7 +5662,8 @@
       "qty": 110,
       "unit": "מ״ל",
       "approx": true,
-      "note": "חצי כוס"
+      "note": "חצי כוס",
+      "dens": 0.92
      },
      {
       "id": "egg",
@@ -5661,7 +5699,8 @@
       "qty": 60,
       "unit": "מ״ל",
       "approx": true,
-      "note": "רבע כוס"
+      "note": "רבע כוס",
+      "dens": 0.92
      },
      {
       "id": "leek",
@@ -6085,7 +6124,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 0.92
      },
      {
       "id": "dij",
@@ -6112,7 +6152,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.1
      },
      {
       "id": "sp",
@@ -6189,7 +6230,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 1.15
      },
      {
       "id": "ss",
@@ -6198,7 +6240,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.3
      },
      {
       "id": "honey",
@@ -6216,7 +6259,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 1.2
      },
      {
       "id": "gar",
@@ -6270,7 +6314,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 1.0
      }
     ]
    }
@@ -6382,7 +6427,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 0.92
      },
      {
       "id": "ghee",
@@ -6436,7 +6482,8 @@
       "qty": 360,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כוס וחצי"
+      "note": "כוס וחצי",
+      "dens": 1.0
      },
      {
       "id": "cr",
@@ -6445,7 +6492,8 @@
       "qty": 360,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כוס וחצי"
+      "note": "כוס וחצי",
+      "dens": 1.0
      },
      {
       "id": "sp2",
@@ -6653,7 +6701,8 @@
       "qty": 15,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כף"
+      "note": "כף",
+      "dens": 1.01
      },
      {
       "id": "soy",
@@ -6662,7 +6711,8 @@
       "qty": 30,
       "unit": "מ״ל",
       "approx": true,
-      "note": "2 כפות"
+      "note": "2 כפות",
+      "dens": 1.15
      },
      {
       "id": "cm",
@@ -6671,7 +6721,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 0.97
      },
      {
       "id": "oil",
@@ -6680,7 +6731,8 @@
       "qty": 80,
       "unit": "מ״ל",
       "approx": true,
-      "note": "שליש כוס"
+      "note": "שליש כוס",
+      "dens": 0.92
      },
      {
       "id": "pw",
@@ -6689,7 +6741,8 @@
       "qty": 45,
       "unit": "מ״ל",
       "approx": true,
-      "note": "3 כפות"
+      "note": "3 כפות",
+      "dens": 1.0
      },
      {
       "id": "g1",
@@ -6810,7 +6863,8 @@
       "qty": 110,
       "unit": "מ״ל",
       "approx": true,
-      "note": "חצי כוס"
+      "note": "חצי כוס",
+      "dens": 0.92
      },
      {
       "id": "salt",
@@ -7058,7 +7112,8 @@
       "qty": 50,
       "unit": "מ״ל",
       "approx": false,
-      "note": null
+      "note": null,
+      "dens": 1.03
      },
      {
       "id": "ps",
@@ -7085,7 +7140,8 @@
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
-      "note": "כפית"
+      "note": "כפית",
+      "dens": 0.95
      },
      {
       "id": "choc",
