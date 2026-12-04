@@ -100,7 +100,7 @@ function addTimers(html) {
       TIME_RE.lastIndex = 0;
       var m = new RegExp(TIME_RE.source).exec(txt); if (!m) return txt;
       var secs = timeSecs(m); if (!secs || secs > 86400) return txt;
-      var clock = /Android/i.test(navigator.userAgent) ? ' <button type="button" class="tbtn tclk" data-secs="' + secs + '" aria-label="פתח טיימר באפליקציית השעון">שעון</button>' : '';
+      var clock = /Android/i.test(navigator.userAgent) && !(function () { try { return localStorage.getItem('rb-noclock'); } catch (e) { return null; } })() ? ' <button type="button" class="tbtn tclk" data-secs="' + secs + '" aria-label="פתח טיימר באפליקציית השעון">שעון</button>' : '';
       return txt + ' <button type="button" class="tbtn" data-secs="' + secs + '" data-label="' + txt.replace(/"/g, '') + '" aria-label="התחל טיימר ל' + txt.replace(/"/g, '') + '">\u23F1 התחל</button>' + clock;
     });
   }).join('');
@@ -306,11 +306,8 @@ function openClock(secs, label) {
   var lab = encodeURIComponent((curTitle || 'מתכון').slice(0, 40));
   var base = 'action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH=' + secs + ';S.android.intent.extra.alarm.MESSAGE=' + lab;
   var variants = [
-    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
-    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';end',
     'intent:#Intent;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
-    'intent:#Intent;' + base + ';end',
-    'intent:#Intent;package=com.google.android.deskclock;' + base + ';end'
+    'intent:#Intent;' + base + ';end'
   ];
   var left = false, i = 0;
   function gone() { left = true; }
@@ -325,7 +322,7 @@ function openClock(secs, label) {
   function done(ok) {
     document.removeEventListener('visibilitychange', gone); window.removeEventListener('pagehide', gone); window.removeEventListener('blur', gone);
     clockBusy = false;
-    if (!ok) { startInApp(secs, label); toast('אפליקציית השעון לא נפתחה בטלפון הזה. הפעלתי טיימר בתוך האפליקציה במקום.'); }
+    if (!ok) { try { localStorage.setItem('rb-noclock', '1'); } catch (e) {} var cb = document.querySelectorAll('.tclk'); for (var k = 0; k < cb.length; k++) cb[k].hidden = true; startInApp(secs, label); toast('אפליקציית השעון לא נפתחה. הפעלתי טיימר בתוך האפליקציה, וכפתור השעון הוסתר.'); }
   }
   next();
 }
