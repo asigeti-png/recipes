@@ -306,11 +306,11 @@ function openClock(secs, label) {
   var lab = encodeURIComponent((curTitle || 'מתכון').slice(0, 40));
   var base = 'action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH=' + secs + ';S.android.intent.extra.alarm.MESSAGE=' + lab;
   var variants = [
+    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
+    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';end',
     'intent:#Intent;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
     'intent:#Intent;' + base + ';end',
-    'intent:#Intent;package=com.google.android.deskclock;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
-    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';end',
-    'intent:#Intent;package=com.android.deskclock;' + base + ';end'
+    'intent:#Intent;package=com.google.android.deskclock;' + base + ';end'
   ];
   var left = false, i = 0;
   function gone() { left = true; }
