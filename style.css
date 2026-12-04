@@ -77,3 +77,7 @@ body{padding-bottom:70px}
 
 #toast{position:fixed;inset-inline:12px;bottom:80px;z-index:60;background:#B8431F;color:#fff;padding:10px 14px;border-radius:10px;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 #toast[hidden]{display:none}
+
+.trow{cursor:pointer}
+ol.steps li.flash{animation:fl 2.6s ease-out;border-radius:10px}
+@keyframes fl{0%,60%{background:#ffe2a8}100%{background:transparent}}
