@@ -7026,5 +7026,128 @@
    "text": "תמונה מעמוד המתכון באוסטה",
    "url": "https://ostarecipes.com/s/recipes/4HmSvDehGjfY9mHqTyL6"
   }
+ },
+ {
+  "id": "ig-dgchbhztqev",
+  "title": "ביסים פריכים משקדים ושוקולד מריר",
+  "diet": "חלבי",
+  "meal": "עוגות וקינוחים",
+  "tags": [
+   "שקדים",
+   "שוקולד",
+   "חטיף"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "alm",
+      "name": "שקדים פרוסים, מולבנים",
+      "short": "שקדים",
+      "qty": 320,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "white",
+      "name": "חלבוני ביצה",
+      "short": "חלבונים",
+      "qty": 50,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "ps",
+      "name": "אבקת סוכר",
+      "short": "אבקת סוכר",
+      "qty": 30,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "honey",
+      "name": "דבש",
+      "short": "דבש",
+      "qty": 25,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "van",
+      "name": "תמצית וניל",
+      "short": "xx",
+      "qty": 5,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "choc",
+      "name": "שוקולד מריר 70%",
+      "short": "שוקולד",
+      "qty": 100,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "co",
+      "name": "שמן קוקוס",
+      "short": "xx",
+      "qty": 5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מערבבים בקערה את ה{i:white}, אבקת הסוכר, ה{i:honey} והווניל.",
+     "מקפלים פנימה את ה{i:alm} הפרוסים עד שהם מצופים באופן אחיד.",
+     "מורחים על תבנית מרופדת בנייר אפייה ולוחצים לשכבה דקה ואחידה אחת.",
+     "אופים ב-160 מעלות 20 עד 25 דקות, או עד הזהבה.",
+     "חורצים בעדינות לריבועים בגודל ביס כשהם עדיין חמים, ומניחים להתקרר לגמרי.",
+     "ממיסים יחד את ה{i:choc} המריר ושמן הקוקוס בפרצי מיקרוגל קצרים, ומערבבים ביניהם.",
+     "שוברים את לוח ה{i:alm} לכ-40 חתיכות, וטובלים או מזלפים עם ה{i:choc} המומס.",
+     "מקררים או מקפיאים עד שה{i:choc} מתייצב."
+    ]
+   }
+  ],
+  "notes": [
+   "המתכון בכתובית באנגלית ותורגם. הכמויות ללא שינוי, חוץ מכפיות שהומרו בקירוב.",
+   "ערכים תזונתיים לביס לפי היוצר: 65 קלוריות, 2 גרם חלבון, 5 גרם שומן, 4 גרם פחמימות.",
+   "היוצר מציין שהמתכון בהשראת @sivanskitchen. לא צוין אחסון."
+  ],
+  "creator": {
+   "name": "@stefan_agcoaching",
+   "url": "https://www.instagram.com/stefan_agcoaching/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DgcHBHzTqev/"
+   }
+  ],
+  "prepMin": 20,
+  "cookMin": 25,
+  "intro": "ביסים פריכים של שקדים ושוקולד מריר, כ-65 קלוריות לביס לפי היוצר. יוצא בערך 40 ביסים.",
+  "photo": {
+   "src": "photos/ig-dgchbhztqev.jpg",
+   "alt": "ביסים פריכים משקדים ושוקולד מריר"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DgcHBHzTqev/"
+  }
  }
 ]
