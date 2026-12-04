@@ -1,5 +1,5 @@
 /* v3: network first for everything, saved copy only when offline. */
-var VERSION = 'v8';
+var VERSION = 'v9';
 var CACHE = 'rb-' + VERSION;
 self.addEventListener('install', function (e) { e.waitUntil(self.skipWaiting()); });
 self.addEventListener('activate', function (e) {
