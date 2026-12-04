@@ -74,3 +74,6 @@ ul.notes { margin:0; padding-inline-start:20px; color:var(--ink2); }
 @keyframes bl{50%{opacity:.35}}
 #tbar .tx{font:inherit;font-size:14px;padding:4px 12px;border-radius:14px;border:1px solid #fff;background:transparent;color:#fff;min-height:32px}
 body{padding-bottom:70px}
+
+#toast{position:fixed;inset-inline:12px;bottom:80px;z-index:60;background:#B8431F;color:#fff;padding:10px 14px;border-radius:10px;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#toast[hidden]{display:none}
