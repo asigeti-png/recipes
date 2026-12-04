@@ -279,11 +279,7 @@ function tick() {
 document.addEventListener('click', function (e) {
   var b = e.target.closest && e.target.closest('.tbtn'); if (!b) return;
   var secs = +b.getAttribute('data-secs');
-  if (b.classList.contains('tclk')) {
-    var lab = encodeURIComponent((curTitle || 'מתכון').slice(0, 40));
-    location.href = 'intent:#Intent;action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH=' + secs + ';S.android.intent.extra.alarm.MESSAGE=' + lab + ';B.android.intent.extra.alarm.SKIP_UI=true;end';
-    return;
-  }
+  if (b.classList.contains('tclk')) { openClock(secs, b.getAttribute('data-label') || fmtT(secs)); return; }
   ensureAudio();
   try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch (e) {}
   timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), end: Date.now() + secs * 1000, label: b.getAttribute('data-label') || fmtT(secs), title: curTitle });
@@ -292,3 +288,44 @@ document.addEventListener('click', function (e) {
 document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
 setInterval(tick, 500);
 renderTimers();
+
+/* ---------- open phone Clock app (best effort) ---------- */
+var clockBusy = false;
+function toast(msg) {
+  var t = document.getElementById('toast');
+  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+  t.textContent = msg; t.hidden = false; clearTimeout(toast._h); toast._h = setTimeout(function () { t.hidden = true; }, 6000);
+}
+function startInApp(secs, label) {
+  ensureAudio();
+  timers.push({ id: Date.now() + Math.floor(Math.random() * 1000), end: Date.now() + secs * 1000, label: label, title: curTitle });
+  saveTimers(); renderTimers();
+}
+function openClock(secs, label) {
+  if (clockBusy) return; clockBusy = true;
+  var lab = encodeURIComponent((curTitle || 'מתכון').slice(0, 40));
+  var base = 'action=android.intent.action.SET_TIMER;i.android.intent.extra.alarm.LENGTH=' + secs + ';S.android.intent.extra.alarm.MESSAGE=' + lab;
+  var variants = [
+    'intent:#Intent;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
+    'intent:#Intent;' + base + ';end',
+    'intent:#Intent;package=com.google.android.deskclock;' + base + ';B.android.intent.extra.alarm.SKIP_UI=true;end',
+    'intent:#Intent;package=com.sec.android.app.clockpackage;' + base + ';end',
+    'intent:#Intent;package=com.android.deskclock;' + base + ';end'
+  ];
+  var left = false, i = 0;
+  function gone() { left = true; }
+  document.addEventListener('visibilitychange', gone); window.addEventListener('pagehide', gone); window.addEventListener('blur', gone);
+  toast('מנסה לפתוח את אפליקציית השעון…');
+  function next() {
+    if (left || document.hidden) { done(true); return; }
+    if (i >= variants.length) { done(false); return; }
+    try { location.href = variants[i++]; } catch (e) {}
+    setTimeout(next, 1000);
+  }
+  function done(ok) {
+    document.removeEventListener('visibilitychange', gone); window.removeEventListener('pagehide', gone); window.removeEventListener('blur', gone);
+    clockBusy = false;
+    if (!ok) { startInApp(secs, label); toast('אפליקציית השעון לא נפתחה בטלפון הזה. הפעלתי טיימר בתוך האפליקציה במקום.'); }
+  }
+  next();
+}
