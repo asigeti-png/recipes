@@ -1,7 +1,7 @@
 /* Offline support. Bump VERSION when app files change. Recipe data and photos update by themselves. */
-var VERSION = 'v1';
+var VERSION = 'v2';
 var SHELL = 'shell-' + VERSION, DATA = 'data-v1';
-var FILES = ['./', 'index.html', 'style.css', 'app.js', 'nosleep.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+var FILES = ['./', 'index.html', 'style.css', 'app.js', 'nosleep.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/icon.svg', 'icons/favicon-32.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(SHELL).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
