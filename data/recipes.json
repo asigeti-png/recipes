@@ -5124,5 +5124,465 @@
    "text": "תמונה מהרילס באינסטגרם",
    "url": "https://www.instagram.com/reel/Dd0wX1Sx46-/"
   }
+ },
+ {
+  "id": "ig-dvqj45scoab",
+  "title": "לזניית גיוזה עוף (מאודה)",
+  "diet": "בשרי",
+  "meal": "מנות עיקריות",
+  "tags": [
+   "גיוזה",
+   "עוף",
+   "אידוי"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "dough",
+      "name": "דפי בצק כיסונים (חבילה של בצק כיסונים של שמרית)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חבילה אחת, אין משקל במקור"
+     },
+     {
+      "id": "chk",
+      "name": "עוף טחון",
+      "short": "עוף טחון",
+      "qty": 700,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "ro",
+      "name": "בצל סגול קצוץ דק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי בצל"
+     },
+     {
+      "id": "go",
+      "name": "בצל ירוק קצוץ דק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי חבילה"
+     },
+     {
+      "id": "cil",
+      "name": "כוסברה קצוצה דק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי חבילה"
+     },
+     {
+      "id": "shi",
+      "name": "פטריות שיטאקי יבשות, מושרות במים רותחים וקצוצות דק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "8 פטריות"
+     },
+     {
+      "id": "chili",
+      "name": "צ׳ילי חריף קצוץ דק",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "אחד"
+     },
+     {
+      "id": "gar",
+      "name": "שיני שום קצוצות",
+      "short": "xx",
+      "qty": 6,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 שיניים"
+     },
+     {
+      "id": "salt",
+      "name": "מלח",
+      "short": "מלח",
+      "qty": 6,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "pep",
+      "name": "פלפל שחור",
+      "short": "פלפל שחור",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "soy",
+      "name": "סויה",
+      "short": "סויה",
+      "qty": 15,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "so",
+      "name": "שמן שומשום",
+      "short": "xx",
+      "qty": 5,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "co",
+      "name": "שמן צ׳ילי חריף",
+      "short": "xx",
+      "qty": 5,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "bp",
+      "name": "אבקת מרק עוף (עדיף בשרית)",
+      "short": "xx",
+      "qty": 5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "water",
+      "name": "מים רותחים",
+      "short": "מים",
+      "qty": 240,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כוס"
+     },
+     {
+      "id": "s1",
+      "name": "סויה (להגשה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "s2",
+      "name": "שמן צ׳ילי (להגשה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "s3",
+      "name": "עירית קצוצה (להגשה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מערבבים בקערה את כל חומרי המילוי עד לקבלת תערובת אחידה.",
+     "מערבבים כוס {i:water} רותחים עם אבקת מרק העוף לקבלת ציר.",
+     "לוקחים תבנית שמתאימה להיכנס לתוך סיר עם מכסה, כי הבישול נעשה באידוי.",
+     "ש{i:water} מעט ציר בתחתית התבנית. מסדרים מעל שכבה של תשעה דפי כיסונים.",
+     "מורחים שכבה דקה ואחידה מתערובת העוף.",
+     "ממשיכים שוב: שכבת דפי כיסונים, שכבת עוף, וכך בשכבות נוספות עד סיום המילוי.",
+     "בסיום מוסיפים מעל מעט ציר, פחות מרבע כוס, רק כדי ליצור לחות באידוי.",
+     "בסיר גדול ש{i:water} שכבה דקה של מים רותחים ומביאים לרתיחה.",
+     "מניחים את התבנית בתוך הסיר, סוגרים מכסה ומאדים 25 עד 30 דקות, עד שהמילוי מוכן והדפים רכים.",
+     "מגישים עם {i:soy}, שמן צ׳ילי ועירית קצוצה."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור חלק מהמצרכים ללא משקל (בצל, כוסברה, פטריות, צ׳ילי וחבילת הבצק), ולכן הם לא הומרו לגרמים."
+  ],
+  "creator": {
+   "name": "@edrikobi",
+   "url": "https://www.instagram.com/edrikobi/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DVQJ45sCOab/"
+   }
+  ],
+  "prepMin": 25,
+  "cookMin": 30,
+  "intro": "טרנד לזניית הגיוזה, עם בצק כיסונים מרודד ומצונן. מבשלים באידוי בתבנית בתוך סיר.",
+  "photo": {
+   "src": "photos/ig-dvqj45scoab.jpg",
+   "alt": "לזניית גיוזה עוף (מאודה)"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DVQJ45sCOab/"
+  }
+ },
+ {
+  "id": "ig-dvwf1lzcmm5",
+  "title": "צ׳יקן באטר (עוף בקארי הודי)",
+  "diet": "בשרי",
+  "meal": "מנות עיקריות",
+  "tags": [
+   "עוף",
+   "קארי",
+   "הודי"
+  ],
+  "baseServings": 1,
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "chk",
+      "name": "חזה עוף, חתוך ל-8 חתיכות כל אחד",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "4 חזות עוף, אין משקל במקור"
+     },
+     {
+      "id": "on1",
+      "name": "בצל (למרינדה)",
+      "short": "xx",
+      "qty": 75,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי בצל, משקל מוערך"
+     },
+     {
+      "id": "ch1",
+      "name": "צ׳ילי ירוק (למרינדה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי"
+     },
+     {
+      "id": "cil1",
+      "name": "כוסברה (למרינדה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי צרור"
+     },
+     {
+      "id": "gar1",
+      "name": "שיני שום (למרינדה)",
+      "short": "xx",
+      "qty": 12,
+      "unit": "גרם",
+      "approx": true,
+      "note": "4 שיניים"
+     },
+     {
+      "id": "gin1",
+      "name": "חתיכת ג׳ינג׳ר (למרינדה)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חתיכה אחת"
+     },
+     {
+      "id": "cum1",
+      "name": "כמון (למרינדה)",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "co1",
+      "name": "כוסברה יבשה (למרינדה)",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "fen",
+      "name": "זרעי שומר",
+      "short": "xx",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "tur",
+      "name": "כורכום או טרי",
+      "short": "xx",
+      "qty": 1.5,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "on2",
+      "name": "בצלים לבנים פרוסים (לרוטב)",
+      "short": "בצלים",
+      "qty": 450,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 בצלים, משקל מוערך"
+     },
+     {
+      "id": "gar2",
+      "name": "שום (לרוטב)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "4 ראשים כפי שכתוב במקור (כנראה 4 שיניים)"
+     },
+     {
+      "id": "gin2",
+      "name": "חתיכה גדולה של ג׳ינג׳ר (לרוטב)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "tom",
+      "name": "קופסת רסק עגבניות",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "קופסה, אין משקל במקור"
+     },
+     {
+      "id": "cm",
+      "name": "קופסת חלב קוקוס",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "קופסה, אין משקל במקור"
+     },
+     {
+      "id": "cum2",
+      "name": "כמון (לרוטב)",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "co2",
+      "name": "כוסברה יבשה (לרוטב)",
+      "short": "xx",
+      "qty": 2,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "fg",
+      "name": "פונוגריק (חילבה)",
+      "short": "xx",
+      "qty": 3,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כפית"
+     },
+     {
+      "id": "cil2",
+      "name": "כוסברה טרייה (לרוטב)",
+      "short": "xx",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "חצי צרור"
+     },
+     {
+      "id": "cash",
+      "name": "קשיו גולמי",
+      "short": "קשיו",
+      "qty": 80,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "חותכים את העוף. טוחנים את שאר מצרכי המרינדה למשחה ומתבלים בה את חזה העוף לפחות שעתיים, ועדיף 24 שעות.",
+     "מבשלים את ה{i:on2} הפרוסים עד הזהבה ורכות, מוסיפים שום וג׳ינג׳ר, מוסיפים תבלינים, {i:cash} ועגבניות, ומבשלים 15 עד 20 דקות על אש קטנה.",
+     "צולים את העוף על אש גבוהה עד הזהבה, הופכים וחוזרים.",
+     "לסיום הרוטב מוסיפים חלב קוקוס, מבשלים 10 דקות וטוחנים. מתקנים תיבול במלח ובסוכר.",
+     "מוסיפים את העוף לרוטב, מערבבים ומחממים עד רתיחה. מגישים."
+    ]
+   }
+  ],
+  "notes": [
+   "המתכון באנגלית ותורגם. חלק גדול מהכמויות במקור הן ללא משקל (קופסאות, צרורות), ולא הומרו.",
+   "במקור כתוב 4 \"bulbs\" של שום (ראשי שום), כנראה הכוונה לשיניים. כדאי לבדוק מול הסרטון.",
+   "במקור הרשימה כוללת כורכום \"טרי אם יש לכם\", וזה כתוב בהערה.",
+   "לא נאמר כמה מנות יוצאות."
+  ],
+  "creator": {
+   "name": "@chefthomasyouell",
+   "url": "https://www.instagram.com/chefthomasyouell/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/DVWf1lZCMM5/"
+   }
+  ],
+  "prepMin": 30,
+  "cookMin": 45,
+  "intro": "קארי הודי קלאסי, מתאים לפתיחה בטעימת אוכל הודי. מוגש עם כוסברה, חלב קוקוס וקשיו קלוי.",
+  "photo": {
+   "src": "photos/ig-dvwf1lzcmm5.jpg",
+   "alt": "צ׳יקן באטר (עוף בקארי הודי)"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/DVWf1lZCMM5/"
+  }
  }
 ]
