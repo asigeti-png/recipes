@@ -7378,7 +7378,7 @@
      {
       "id": "but",
       "name": "חמאה",
-      "short": "החמאה",
+      "short": "חמאה",
       "qty": 100,
       "unit": "גרם",
       "approx": false,
@@ -7387,7 +7387,7 @@
      {
       "id": "sug",
       "name": "סוכר",
-      "short": "הסוכר",
+      "short": "סוכר",
       "qty": 12,
       "unit": "גרם",
       "approx": true,
@@ -7396,7 +7396,7 @@
      {
       "id": "van",
       "name": "תמצית וניל",
-      "short": "התמצית וניל",
+      "short": "תמצית וניל",
       "qty": 5,
       "unit": "מ״ל",
       "approx": true,
@@ -7406,7 +7406,7 @@
      {
       "id": "water",
       "name": "מים",
-      "short": "המים",
+      "short": "מים",
       "qty": 240,
       "unit": "מ״ל",
       "approx": true,
@@ -7416,7 +7416,7 @@
      {
       "id": "milk",
       "name": "חלב",
-      "short": "החלב",
+      "short": "חלב",
       "qty": 120,
       "unit": "מ״ל",
       "approx": true,
@@ -7426,7 +7426,7 @@
      {
       "id": "flour",
       "name": "קמח",
-      "short": "הקמח",
+      "short": "קמח",
       "qty": 200,
       "unit": "גרם",
       "approx": false,
@@ -7435,7 +7435,7 @@
      {
       "id": "egg",
       "name": "ביצים לארג׳",
-      "short": "הביצים",
+      "short": "ביצים",
       "qty": 180,
       "unit": "גרם",
       "approx": true,
@@ -7444,7 +7444,7 @@
      {
       "id": "oil",
       "name": "שמן לטיגון",
-      "short": "השמן",
+      "short": "שמן",
       "qty": null,
       "unit": null,
       "approx": false,
@@ -7453,7 +7453,7 @@
      {
       "id": "cs",
       "name": "סוכר קינמון לציפוי",
-      "short": "סוכר הקינמון",
+      "short": "סוכר קינמון",
       "qty": null,
       "unit": null,
       "approx": false,
