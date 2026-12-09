@@ -7357,5 +7357,148 @@
    "text": "תמונה: Funda Taşcı, ויקיפדיה Commons, CC BY-SA 4.0 (תמונה להמחשה)",
    "url": "https://commons.wikimedia.org/wiki/File:Marinara_sos.jpg"
   }
+ },
+ {
+  "id": "ig-cyqfssbsyx",
+  "title": "צ׳ורוס",
+  "diet": "חלבי",
+  "meal": "עוגות וקינוחים",
+  "tags": [
+   "צ׳ורוס",
+   "מטוגן",
+   "קינמון",
+   "קינוח"
+  ],
+  "baseServings": 1,
+  "intro": "צ׳ורוס כמו מהסרטים, מבצק שמבשלים בסיר ומזלפים לשמן רותח.",
+  "sections": [
+   {
+    "title": null,
+    "items": [
+     {
+      "id": "but",
+      "name": "חמאה",
+      "short": "החמאה",
+      "qty": 100,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "sug",
+      "name": "סוכר",
+      "short": "הסוכר",
+      "qty": 12,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כף"
+     },
+     {
+      "id": "van",
+      "name": "תמצית וניל",
+      "short": "התמצית וניל",
+      "qty": 5,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כפית",
+      "dens": 0.95
+     },
+     {
+      "id": "water",
+      "name": "מים",
+      "short": "המים",
+      "qty": 240,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כוס",
+      "dens": 1.0
+     },
+     {
+      "id": "milk",
+      "name": "חלב",
+      "short": "החלב",
+      "qty": 120,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "חצי כוס",
+      "dens": 1.03
+     },
+     {
+      "id": "flour",
+      "name": "קמח",
+      "short": "הקמח",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "egg",
+      "name": "ביצים לארג׳",
+      "short": "הביצים",
+      "qty": 180,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 ביצים גדולות"
+     },
+     {
+      "id": "oil",
+      "name": "שמן לטיגון",
+      "short": "השמן",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "cs",
+      "name": "סוכר קינמון לציפוי",
+      "short": "סוכר הקינמון",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "בסיר שמים את ה{i:but}, ה{i:sug}, ה{i:van}, ה{i:water} וה{i:milk}, ומביאים לרתיחה.",
+     "מורידים לאש נמוכה ומוסיפים את ה{i:flour}.",
+     "מערבבים היטב ומבשלים על אש נמוכה עד בינונית עד שמקבלים בצק חלק. טיפ מהיוצר: הבצק מוכן כשהוא מתחיל להשאיר סימנים על הסיר, כמו שכבה דקה דקה של בצק שנדבקת אליו.",
+     "מעבירים את הבצק לקערת מיקסר ונותנים לו 5 דקות להתקרר.",
+     "בהדרגה, תוך כדי הפעלת המיקסר עם וו גיטרה, מוסיפים את ה{i:egg} עד לבצק חלק.",
+     "מעבירים לשקית זילוף ומזלפים ישר לתוך ה{i:oil} הרותח.",
+     "מטגנים עד שהצ׳ורוס זהובים, מצפים ב{i:cs} ונהנים."
+    ]
+   }
+  ],
+  "notes": [
+   "במקור הכמויות בכוסות, בכפות ובכפיות, וכאן הומרו לגרם ולמ״ל בקירוב.",
+   "הבצק מתנפח מאוד בטיגון. לפי היוצר, צנטר (דיזה) קטן יותר ייתן צ׳ורוס דקים יותר.",
+   "במקור לא צוינו כמות השמן לטיגון וכמות סוכר הקינמון, וגם לא זמן הטיגון.",
+   "הסרטון והכתובית פורסמו ב-2022."
+  ],
+  "creator": {
+   "name": "@ben.shai",
+   "url": "https://www.instagram.com/ben.shai/"
+  },
+  "sources": [
+   {
+    "label": "הרילס באינסטגרם",
+    "url": "https://www.instagram.com/reel/CYqfs-SBSyx/"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-cyqfssbsyx.jpg",
+   "alt": "צ׳ורוס"
+  },
+  "photoCredit": {
+   "text": "תמונה מהרילס באינסטגרם",
+   "url": "https://www.instagram.com/reel/CYqfs-SBSyx/"
+  }
  }
 ]
