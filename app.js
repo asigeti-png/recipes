@@ -148,7 +148,7 @@ function renderRecipe(id) {
     document.getElementById('sn').textContent = cur;
     document.getElementById('minus').disabled = cur <= 1;
     var rs = document.getElementById('reset'); rs.hidden = cur === base; rs.textContent = 'איפוס ל-' + base;
-    document.getElementById('snote').innerHTML = 'המתכון המקורי ל-' + base + ' מנות. כל הכמויות מתעדכנות לפי מספר המנות שבחרת.' +
+    document.getElementById('snote').innerHTML = (r.baseServingsEstimated ? 'כ-' + base + ' מנות לפי הערכה. הכמויות שניתנו בגרם ובמ״ל מתעדכנות לפי מספר המנות שבחרת.' : 'המתכון המקורי ל-' + base + ' מנות. כל הכמויות מתעדכנות לפי מספר המנות שבחרת.') +
       (r.yield ? ' יוצא בערך <bdi>' + fmt(r.yield.n * f) + '</bdi> ' + esc(r.yield.label) + (r.yield.detail ? ' (' + esc(r.yield.detail) + ')' : '') + '.' : '');
     document.getElementById('ings').innerHTML = r.sections.map(function (s) {
       return (s.title ? '<h3 class="sub3">' + esc(s.title) + '</h3>' : '') + '<ul class="ings">' + s.items.map(function (i) {
