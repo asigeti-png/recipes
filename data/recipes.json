@@ -7910,5 +7910,1026 @@
    "text": "תמונה מהסרטון המלא של בן שי (חתוכה)",
    "url": "https://www.youtube.com/watch?v=gA5c-vEX880"
   }
+ },
+ {
+  "id": "ig-dg5wfh2ktfk-garlic",
+  "title": "מרק שום פרובנסאלי",
+  "diet": "חלבי",
+  "meal": "מרקים",
+  "tags": [
+   "מרקים צרפתיים",
+   "מרקי חורף",
+   "Aigo Boulido"
+  ],
+  "baseServings": 4,
+  "intro": "מרק שום חלק עם מרווה, קרוטון גרוייר וביצה עלומה.",
+  "sections": [
+   {
+    "title": "למרק",
+    "items": [
+     {
+      "id": "water",
+      "name": "מים",
+      "short": "מים",
+      "qty": 1200,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 1.0
+     },
+     {
+      "id": "garlic",
+      "name": "שום",
+      "short": "שום",
+      "qty": 48,
+      "unit": "גרם",
+      "approx": true,
+      "note": "16 שיני שום"
+     },
+     {
+      "id": "sage",
+      "name": "עלי מרווה",
+      "short": "עלי מרווה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "12 עלים, משקל לא צוין"
+     },
+     {
+      "id": "bay",
+      "name": "עלה דפנה",
+      "short": "עלה דפנה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "עלה אחד, משקל לא צוין"
+     },
+     {
+      "id": "oil",
+      "name": "שמן זית",
+      "short": "שמן זית",
+      "qty": 60,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "4 כפות",
+      "dens": 0.92
+     },
+     {
+      "id": "sp",
+      "name": "מלח ופלפל שחור",
+      "short": "מלח ופלפל שחור",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     }
+    ]
+   },
+   {
+    "title": "להגשה",
+    "items": [
+     {
+      "id": "cheese",
+      "name": "גבינת גרוייר מגוררת",
+      "short": "גבינת גרוייר מגוררת",
+      "qty": 120,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "bread",
+      "name": "לחם כפרי",
+      "short": "לחם כפרי",
+      "qty": 120,
+      "unit": "גרם",
+      "approx": true,
+      "note": "4 פרוסות, משקל משוער לפי עובי הפרוסה"
+     },
+     {
+      "id": "egg",
+      "name": "ביצים",
+      "short": "ביצים",
+      "qty": 240,
+      "unit": "גרם",
+      "approx": true,
+      "note": "4 ביצים גדולות, בערך 60 גרם לביצה (עם הקליפה)"
+     },
+     {
+      "id": "vin",
+      "name": "חומץ",
+      "short": "חומץ",
+      "qty": 15,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כף אחת",
+      "dens": 1.01
+     },
+     {
+      "id": "poach",
+      "name": "מים לחליטת הביצים",
+      "short": "מים לחליטת הביצים",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מקלפים וחוצים לאורך את שיני ה{i:garlic}. מעבירים לסיר עם ה{i:water} ומעט מלח מתוך ה{i:sp}. מרתיחים ומבשלים על להבה נמוכה 15 דקות.",
+     "מכבים את האש. מוסיפים {i:sage} ו{i:bay}, מכסים ומשרים 5 דקות.",
+     "מוציאים את עלי המרווה והדפנה. טוחנים בבלנדר מוט ומזלפים בהדרגה {i:oil} בטמפרטורת החדר, עד שהמרק חלק. מתקנים תיבול עם {i:sp}.",
+     "קולים את פרוסות ה{i:bread}, מפזרים עליהן {i:cheese} ומעבירים לגריל בתנור עד שהגבינה נמסה ומזהיבה.",
+     "מחממים בסיר נפרד {i:poach} עם ה{i:vin} לבעבוע עדין. שוברים את ה{i:egg} אחת-אחת לקערית, מחליקים למים וחולטים כ-3 דקות לפי המקור. מוציאים בכף מחוררת.",
+     "מניחים קרוטון גבינה וביצה עלומה בכל קערה עמוקה, ויוצקים את המרק החם מסביב."
+    ]
+   }
+  ],
+  "notes": [
+   "אם החלמון נשאר רך, משתמשים בביצים מפוסטרות; אחרת מבשלים עד שגם החלמון וגם החלבון מוצקים. זו הערת בטיחות, לא חלק מהפוסט.",
+   "כמויות שהומרו מסומנות כערכים מקורבים. מידות שנשארו לפי הטעם, ללא כמות או בספירה אינן מתעדכנות במחשבון."
+  ],
+  "creator": {
+   "name": "אוהד אמזלג (@ohad_amzalleg)",
+   "url": "https://www.instagram.com/ohad_amzalleg/"
+  },
+  "sources": [
+   {
+    "label": "הפוסט של אוהד אמזלג, שקופית 2",
+    "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+   },
+   {
+    "label": "בטיחות ביצים (FDA)",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+   },
+   {
+    "label": "אומדן משקל פרוסת לחם",
+    "url": "https://www.scaleforgram.com/blog/average-weight-of-common-foods"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-dg5wfh2ktfk-garlic.jpg",
+   "alt": "איור של מרק שום פרובנסאלי"
+  },
+  "photoCredit": {
+   "text": "איור מהפוסט של אוהד אמזלג, שסומן באינסטגרם כתוכן AI (חתוך)",
+   "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+  }
+ },
+ {
+  "id": "ig-dg5wfh2ktfk-onion",
+  "title": "מרק בצל צרפתי",
+  "diet": "חלבי",
+  "meal": "מרקים",
+  "tags": [
+   "מרקים צרפתיים",
+   "מרקי חורף",
+   "Soupe à l’oignon gratinée"
+  ],
+  "baseServings": 4,
+  "intro": "בצל שמקרמלים לאט, עם יין לבן וקרוטון גרוייר שמשחים בגריל.",
+  "sections": [
+   {
+    "title": "למרק",
+    "items": [
+     {
+      "id": "onion",
+      "name": "בצל צהוב",
+      "short": "בצל צהוב",
+      "qty": 1000,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "butter",
+      "name": "חמאה",
+      "short": "חמאה",
+      "qty": 40,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "oil",
+      "name": "שמן זית",
+      "short": "שמן זית",
+      "qty": 30,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "2 כפות",
+      "dens": 0.92
+     },
+     {
+      "id": "flour",
+      "name": "קמח",
+      "short": "קמח",
+      "qty": 10,
+      "unit": "גרם",
+      "approx": false,
+      "note": "כף שטוחה, לפי השקופית"
+     },
+     {
+      "id": "wine",
+      "name": "יין לבן",
+      "short": "יין לבן",
+      "qty": 150,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 0.99
+     },
+     {
+      "id": "stock",
+      "name": "ציר בקר או ציר ירקות",
+      "short": "ציר",
+      "qty": 1000,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": "לגרסה חלבית ללא בשר משתמשים בציר ירקות",
+      "dens": 1.0
+     },
+     {
+      "id": "thyme",
+      "name": "ענף טימין",
+      "short": "ענף טימין",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "ענף אחד, משקל לא צוין"
+     },
+     {
+      "id": "bay",
+      "name": "עלה דפנה",
+      "short": "עלה דפנה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "עלה אחד, משקל לא צוין"
+     },
+     {
+      "id": "sp",
+      "name": "מלח ופלפל שחור",
+      "short": "מלח ופלפל שחור",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     },
+     {
+      "id": "water",
+      "name": "מים לקרמול הבצל",
+      "short": "מים לקרמול הבצל",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "מעט בכל פעם, בלי כמות מספרית"
+     }
+    ]
+   },
+   {
+    "title": "להקרמה",
+    "items": [
+     {
+      "id": "cheese",
+      "name": "גבינת גרוייר מגוררת",
+      "short": "גבינת גרוייר מגוררת",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "bread",
+      "name": "לחם כפרי",
+      "short": "לחם כפרי",
+      "qty": 120,
+      "unit": "גרם",
+      "approx": true,
+      "note": "4 פרוסות, משקל משוער לפי עובי הפרוסה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": "קרמול הבצל",
+    "steps": [
+     "פורסים דק את ה{i:onion} ומבשלים עם {i:butter}, {i:oil} ומעט מלח מתוך ה{i:sp}. מערבבים עד להשחמה עמוקה.",
+     "מוסיפים {i:water}, מגרדים את תחתית הסיר וחוזרים על הפעולה כמה פעמים."
+    ]
+   },
+   {
+    "title": "בישול",
+    "steps": [
+     "מוסיפים {i:flour}, מערבבים ומבשלים 2 דקות. מוסיפים {i:wine} ומצמצמים.",
+     "מוסיפים את ה{i:stock}, {i:thyme} ו{i:bay}. מבשלים כ-60 דקות."
+    ]
+   },
+   {
+    "title": "הקרמה והגשה",
+    "steps": [
+     "קולים את פרוסות ה{i:bread}. יוצקים מרק לקערות שמתאימות לתנור, מניחים פרוסה על כל קערה ומפזרים {i:cheese}. מעבירים לגריל בתנור עד הזהבה ומגישים מיד."
+    ]
+   }
+  ],
+  "notes": [
+   "סיווג חלבי מתייחס לגרסה עם ציר ירקות. המתכון המקורי מציע גם ציר בקר.",
+   "כמויות שהומרו מסומנות כערכים מקורבים. מידות שנשארו לפי הטעם, ללא כמות או בספירה אינן מתעדכנות במחשבון."
+  ],
+  "creator": {
+   "name": "אוהד אמזלג (@ohad_amzalleg)",
+   "url": "https://www.instagram.com/ohad_amzalleg/"
+  },
+  "sources": [
+   {
+    "label": "הפוסט של אוהד אמזלג, שקופית 3",
+    "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+   },
+   {
+    "label": "צפיפות משוערת של יין לבן",
+    "url": "https://www.foodstandards.gov.au/business/labelling/nutrition-panel-calculator/specific-gravities"
+   },
+   {
+    "label": "אומדן משקל פרוסת לחם",
+    "url": "https://www.scaleforgram.com/blog/average-weight-of-common-foods"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-dg5wfh2ktfk-onion.jpg",
+   "alt": "איור של מרק בצל צרפתי"
+  },
+  "photoCredit": {
+   "text": "איור מהפוסט של אוהד אמזלג, שסומן באינסטגרם כתוכן AI (חתוך)",
+   "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+  }
+ },
+ {
+  "id": "ig-dg5wfh2ktfk-bouillabaisse",
+  "title": "בויאבז ממרסיי",
+  "diet": "פרווה",
+  "meal": "מרקים",
+  "tags": [
+   "מרקים צרפתיים",
+   "מרקי חורף",
+   "Bouillabaisse Marseillaise"
+  ],
+  "baseServings": 4,
+  "intro": "מרק דגים ממרסיי בגרסת אוהד אמזלג, עם חליטת זעפרן, רוטב רוי ובאגט קלוי.",
+  "sections": [
+   {
+    "title": "למרק",
+    "items": [
+     {
+      "id": "bones",
+      "name": "ראשי דגים ואדרות",
+      "short": "ראשי דגים ואדרות",
+      "qty": 600,
+      "unit": "גרם",
+      "approx": true,
+      "note": "לוקוס, לברק ודניס"
+     },
+     {
+      "id": "grouper",
+      "name": "פילה לוקוס",
+      "short": "פילה לוקוס",
+      "qty": 400,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "bass",
+      "name": "פילה לברק",
+      "short": "פילה לברק",
+      "qty": 300,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "bream",
+      "name": "פילה דניס",
+      "short": "פילה דניס",
+      "qty": 300,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "potato",
+      "name": "תפוחי אדמה",
+      "short": "תפוחי אדמה",
+      "qty": 850,
+      "unit": "גרם",
+      "approx": true,
+      "note": "4 תפוחי אדמה, לפי משקל ממוצע של תפוחי אדמה בינוניים"
+     },
+     {
+      "id": "garlic",
+      "name": "שום",
+      "short": "שום",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 שיני שום"
+     },
+     {
+      "id": "shallot",
+      "name": "בצלי שאלוט",
+      "short": "בצלי שאלוט",
+      "qty": 50,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 בצלים בינוניים"
+     },
+     {
+      "id": "tomato",
+      "name": "עגבניות בשלות",
+      "short": "עגבניות בשלות",
+      "qty": 370,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 עגבניות בינוניות"
+     },
+     {
+      "id": "anise",
+      "name": "כוכבי אניס",
+      "short": "כוכבי אניס",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "4 כוכבים, משקל לא צוין"
+     },
+     {
+      "id": "fennel",
+      "name": "זרעי שומר",
+      "short": "זרעי שומר",
+      "qty": 1,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חצי כפית"
+     },
+     {
+      "id": "pastis",
+      "name": "פסטיס",
+      "short": "פסטיס",
+      "qty": 50,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 0.95
+     },
+     {
+      "id": "bay",
+      "name": "עלה דפנה",
+      "short": "עלה דפנה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "עלה אחד, משקל לא צוין"
+     },
+     {
+      "id": "saff",
+      "name": "זעפרן למרק",
+      "short": "זעפרן למרק",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "30 חוטים, משקל לא צוין"
+     },
+     {
+      "id": "oil",
+      "name": "שמן זית",
+      "short": "שמן זית",
+      "qty": 150,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 0.92
+     },
+     {
+      "id": "sp",
+      "name": "מלח ופלפל שחור",
+      "short": "מלח ופלפל שחור",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     },
+     {
+      "id": "water",
+      "name": "מים לציר",
+      "short": "מים לציר",
+      "qty": 1500,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": "הכמות מופיעה בהוראות",
+      "dens": 1.0
+     },
+     {
+      "id": "steep",
+      "name": "מים חמים לזעפרן של המרק",
+      "short": "מים חמים לזעפרן של המרק",
+      "qty": 50,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": "הכמות מופיעה בהוראות",
+      "dens": 1.0
+     }
+    ]
+   },
+   {
+    "title": "לרוטב רוי",
+    "items": [
+     {
+      "id": "g2",
+      "name": "שום לרוטב",
+      "short": "שום לרוטב",
+      "qty": 9,
+      "unit": "גרם",
+      "approx": true,
+      "note": "3 שיני שום"
+     },
+     {
+      "id": "p2",
+      "name": "תפוח אדמה מבושל",
+      "short": "תפוח אדמה מבושל",
+      "qty": 50,
+      "unit": "גרם",
+      "approx": false,
+      "note": "מתוך תפוחי האדמה במרק"
+     },
+     {
+      "id": "yolk",
+      "name": "חלמון מפוסטר",
+      "short": "חלמון מפוסטר",
+      "qty": 18,
+      "unit": "גרם",
+      "approx": true,
+      "note": "חלמון אחד; הפסטור הוא הערת בטיחות שלנו"
+     },
+     {
+      "id": "chilli",
+      "name": "פלפל אדום חריף",
+      "short": "פלפל אדום חריף",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "פלפל קטן אחד, משקל לא צוין"
+     },
+     {
+      "id": "s2",
+      "name": "זעפרן לרוטב",
+      "short": "זעפרן לרוטב",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "15 חוטים, משקל לא צוין"
+     },
+     {
+      "id": "w2",
+      "name": "מים חמים לזעפרן של הרוטב",
+      "short": "מים חמים לזעפרן של הרוטב",
+      "qty": 15,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "כף אחת",
+      "dens": 1.0
+     },
+     {
+      "id": "oil2",
+      "name": "שמן זית",
+      "short": "שמן זית",
+      "qty": 120,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 0.92
+     },
+     {
+      "id": "salt",
+      "name": "מלח לרוטב",
+      "short": "מלח לרוטב",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     }
+    ]
+   },
+   {
+    "title": "להגשה",
+    "items": [
+     {
+      "id": "bread",
+      "name": "פרוסות באגט קלוי",
+      "short": "פרוסות באגט קלוי",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "משרים בנפרד {i:saff} ב{i:steep} ו{i:s2} ב{i:w2}, כ-15 דקות.",
+     "מחממים בסיר גדול {i:oil}. מוסיפים את ה{i:bones}, ה{i:garlic}, ה{i:shallot}, {i:fennel}, {i:anise} ו{i:bay}. צולים כ-5 דקות.",
+     "מוסיפים {i:pastis} ומצמצמים מעט. מוסיפים את ה{i:tomato} ואת ה{i:water}, מרתיחים ומבשלים כ-25 דקות. מסננים ומחזירים את הציר לסיר נקי.",
+     "מוסיפים את ה{i:potato}, מתבלים ב{i:sp} ומבשלים כ-15 דקות, עד שתפוחי האדמה רכים.",
+     "מוסיפים את ה{i:grouper}, ה{i:bass} וה{i:bream} ואת חליטת הזעפרן של המרק. מבשלים בעדינות 12 עד 15 דקות, עד שהדגים עשויים.",
+     "לרוי: טוחנים במעבד מזון {i:p2} מתוך המרק, {i:g2}, {i:yolk}, חליטת הזעפרן של הרוטב, {i:chilli} ו{i:oil2} עד לרוטב סמיך. מתבלים ב{i:salt}.",
+     "מגישים מרק חם עם רוטב רוי ו{i:bread}."
+    ]
+   }
+  ],
+  "notes": [
+   "החלמון ברוטב אינו מתבשל. ההמלצה להשתמש בחלמון מפוסטר היא תוספת בטיחות שלנו.",
+   "המקור מציג את המרק כגרסה כשרה. סיווג פרווה מניח רכיבים מתאימים, לרבות הפסטיס והבאגט.",
+   "כמויות שהומרו מסומנות כערכים מקורבים. מידות שנשארו לפי הטעם, ללא כמות או בספירה אינן מתעדכנות במחשבון."
+  ],
+  "creator": {
+   "name": "אוהד אמזלג (@ohad_amzalleg)",
+   "url": "https://www.instagram.com/ohad_amzalleg/"
+  },
+  "sources": [
+   {
+    "label": "הפוסט של אוהד אמזלג, שקופית 4",
+    "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+   },
+   {
+    "label": "בטיחות ביצים (FDA)",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety"
+   },
+   {
+    "label": "אומדן משקלי ירקות וחלמון",
+    "url": "https://www.scaleforgram.com/blog/average-weight-of-common-foods"
+   },
+   {
+    "label": "אומדן משקל שאלוט",
+    "url": "https://cloudcookbook.jeffdelaney.com/usdafoods/11677/weights"
+   },
+   {
+    "label": "אומדן משקל זרעי שומר",
+    "url": "https://foodindexhq.com/food/fennel-seed"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-dg5wfh2ktfk-bouillabaisse.jpg",
+   "alt": "איור של בויאבז ממרסיי"
+  },
+  "photoCredit": {
+   "text": "איור מהפוסט של אוהד אמזלג, שסומן באינסטגרם כתוכן AI (חתוך)",
+   "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+  }
+ },
+ {
+  "id": "ig-dg5wfh2ktfk-leek-potato",
+  "title": "מרק כרישה ותפוחי אדמה",
+  "diet": "חלבי",
+  "meal": "מרקים",
+  "tags": [
+   "מרקים צרפתיים",
+   "מרקי חורף",
+   "Potage Parmentier"
+  ],
+  "baseServings": 4,
+  "intro": "מרק כרישה ותפוחי אדמה חלק, עם שמנת, קרוטונים וגרוייר.",
+  "sections": [
+   {
+    "title": "למרק",
+    "items": [
+     {
+      "id": "potato",
+      "name": "תפוחי אדמה",
+      "short": "תפוחי אדמה",
+      "qty": 350,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "leek",
+      "name": "כרישה",
+      "short": "כרישה",
+      "qty": 200,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "butter",
+      "name": "חמאה",
+      "short": "חמאה",
+      "qty": 50,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "water",
+      "name": "מים",
+      "short": "מים",
+      "qty": 1000,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 1.0
+     },
+     {
+      "id": "cream",
+      "name": "שמנת",
+      "short": "שמנת",
+      "qty": 100,
+      "unit": "מ״ל",
+      "approx": true,
+      "note": "100 גרם בשקופית, כ-100 מ״ל לפי צפיפות משוערת",
+      "dens": 1.0
+     },
+     {
+      "id": "sp",
+      "name": "מלח ופלפל",
+      "short": "מלח ופלפל",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     }
+    ]
+   },
+   {
+    "title": "להגשה",
+    "items": [
+     {
+      "id": "croutons",
+      "name": "קרוטונים",
+      "short": "קרוטונים",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "cheese",
+      "name": "גבינת גרוייר מגוררת",
+      "short": "גבינת גרוייר מגוררת",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "מקלפים את ה{i:potato} וחותכים לקוביות. מנקים את ה{i:leek}, מסירים את החלק הירוק הקשה וחותכים לטבעות דקות.",
+     "ממיסים את ה{i:butter} בסיר ומטגנים את הכרישה בעדינות כ-5 דקות, עד שהיא רכה.",
+     "מוסיפים את תפוחי האדמה ואת ה{i:water}, מתבלים ב{i:sp} ומערבבים.",
+     "מבשלים ברתיחה חזקה כ-15 דקות ללא מכסה, עד שתפוחי האדמה רכים.",
+     "טוחנים בבלנדר מוט (או במעבד מזון מתאים) עד שהמרק חלק.",
+     "מוסיפים את ה{i:cream}, מערבבים ומחממים בעדינות.",
+     "מגישים חם עם {i:croutons} ו{i:cheese}."
+    ]
+   }
+  ],
+  "notes": [
+   "המקור נתן את השמנת לפי משקל. היא מוצגת גם במ״ל בקירוב; אם שוקלים, משתמשים ב-100 גרם ל-4 מנות.",
+   "כמויות שהומרו מסומנות כערכים מקורבים. מידות שנשארו לפי הטעם, ללא כמות או בספירה אינן מתעדכנות במחשבון."
+  ],
+  "creator": {
+   "name": "אוהד אמזלג (@ohad_amzalleg)",
+   "url": "https://www.instagram.com/ohad_amzalleg/"
+  },
+  "sources": [
+   {
+    "label": "הפוסט של אוהד אמזלג, שקופית 5",
+    "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-dg5wfh2ktfk-leek-potato.jpg",
+   "alt": "איור של מרק כרישה ותפוחי אדמה"
+  },
+  "photoCredit": {
+   "text": "איור מהפוסט של אוהד אמזלג, שסומן באינסטגרם כתוכן AI (חתוך)",
+   "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+  }
+ },
+ {
+  "id": "ig-dg5wfh2ktfk-chestnut",
+  "title": "מרק ערמונים צרפתי",
+  "diet": "חלבי",
+  "meal": "מרקים",
+  "tags": [
+   "מרקים צרפתיים",
+   "מרקי חורף",
+   "Velouté de châtaignes"
+  ],
+  "baseServings": 4,
+  "intro": "מרק ערמונים קטיפתי עם הל ושומר, מוגש עם קרוטונים ושברי ערמונים בחמאה.",
+  "sections": [
+   {
+    "title": "למרק",
+    "items": [
+     {
+      "id": "nuts",
+      "name": "ערמונים קלופים ומבושלים",
+      "short": "ערמונים קלופים ומבושלים",
+      "qty": 335,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "milk",
+      "name": "חלב חם",
+      "short": "חלב חם",
+      "qty": 335,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 1.03
+     },
+     {
+      "id": "cream",
+      "name": "שמנת מתוקה",
+      "short": "שמנת מתוקה",
+      "qty": 100,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 1.0
+     },
+     {
+      "id": "leek",
+      "name": "כרישה, החלק הלבן",
+      "short": "כרישה, החלק הלבן",
+      "qty": 120,
+      "unit": "גרם",
+      "approx": true,
+      "note": "כרישה ושליש בשקופית, משקל משוער"
+     },
+     {
+      "id": "fennel",
+      "name": "גבעולים של עלי שומר",
+      "short": "גבעולים של עלי שומר",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "7 גבעולים, משקל לא צוין"
+     },
+     {
+      "id": "cardamom",
+      "name": "תרמילי הל",
+      "short": "תרמילי הל",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "7 תרמילים, משקל לא צוין"
+     },
+     {
+      "id": "stock",
+      "name": "ציר עוף או ציר ירקות",
+      "short": "ציר",
+      "qty": 335,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": "לגרסה חלבית ללא בשר משתמשים בציר ירקות",
+      "dens": 1.0
+     },
+     {
+      "id": "wine",
+      "name": "יין לבן",
+      "short": "יין לבן",
+      "qty": 135,
+      "unit": "מ״ל",
+      "approx": false,
+      "note": null,
+      "dens": 0.99
+     },
+     {
+      "id": "curry",
+      "name": "מחית קארי (רשות)",
+      "short": "מחית קארי",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כ-1.25 מ״ל (רבע כפית), משקל תלוי במחית"
+     },
+     {
+      "id": "oil",
+      "name": "שמן זית לאידוי",
+      "short": "שמן זית",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     },
+     {
+      "id": "sp",
+      "name": "מלח ופלפל",
+      "short": "מלח ופלפל",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "לפי הטעם"
+     }
+    ]
+   },
+   {
+    "title": "להגשה",
+    "items": [
+     {
+      "id": "bread",
+      "name": "לחם כפרי",
+      "short": "לחם כפרי",
+      "qty": 60,
+      "unit": "גרם",
+      "approx": true,
+      "note": "2 פרוסות, משקל משוער לפי עובי הפרוסה"
+     },
+     {
+      "id": "butter",
+      "name": "חמאה",
+      "short": "חמאה",
+      "qty": 20,
+      "unit": "גרם",
+      "approx": false,
+      "note": null
+     },
+     {
+      "id": "chives",
+      "name": "עירית קצוצה",
+      "short": "עירית קצוצה",
+      "qty": null,
+      "unit": null,
+      "approx": false,
+      "note": "כמות לא צוינה"
+     }
+    ]
+   }
+  ],
+  "stepGroups": [
+   {
+    "title": null,
+    "steps": [
+     "פורסים דק את ה{i:leek} ומאדים ב{i:oil} בלי להשחים. מוסיפים {i:fennel} ו{i:cardamom}.",
+     "מוסיפים את ה{i:wine} ומצמצמים למחצית.",
+     "שומרים כמה מתוך ה{i:nuts} להגשה. מוסיפים לסיר את השאר ואת ה{i:milk}.",
+     "מוסיפים את ה{i:stock} ואת ה{i:curry}, מתבלים ב{i:sp} ומבשלים על אש נמוכה 25 דקות.",
+     "מוציאים את תרמילי ההל ואת גבעולי השומר.",
+     "מוסיפים את ה{i:cream}, טוחנים למרק חלק ומתקנים תיבול.",
+     "חותכים את ה{i:bread} לקוביות קטנות. מפוררים את הערמונים ששמרנו ומזהיבים אותם עם הלחם במחבת ב{i:butter}.",
+     "מגישים חם עם הקרוטונים, שברי הערמונים הזהובים ו{i:chives}."
+    ]
+   }
+  ],
+  "notes": [
+   "סיווג חלבי מתייחס לגרסה עם ציר ירקות. המתכון המקורי מציע גם ציר עוף.",
+   "לא צוין כמה מהערמונים לשמור להגשה.",
+   "כמויות שהומרו מסומנות כערכים מקורבים. מידות שנשארו לפי הטעם, ללא כמות או בספירה אינן מתעדכנות במחשבון."
+  ],
+  "creator": {
+   "name": "אוהד אמזלג (@ohad_amzalleg)",
+   "url": "https://www.instagram.com/ohad_amzalleg/"
+  },
+  "sources": [
+   {
+    "label": "הפוסט של אוהד אמזלג, שקופית 6",
+    "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+   },
+   {
+    "label": "אומדן משקל כרישה אחת (89 גרם)",
+    "url": "https://kcalmate.com/vegetables/"
+   },
+   {
+    "label": "צפיפות משוערת של יין לבן",
+    "url": "https://www.foodstandards.gov.au/business/labelling/nutrition-panel-calculator/specific-gravities"
+   },
+   {
+    "label": "אומדן משקל פרוסת לחם",
+    "url": "https://www.scaleforgram.com/blog/average-weight-of-common-foods"
+   }
+  ],
+  "photo": {
+   "src": "photos/ig-dg5wfh2ktfk-chestnut.jpg",
+   "alt": "איור של מרק ערמונים צרפתי"
+  },
+  "photoCredit": {
+   "text": "איור מהפוסט של אוהד אמזלג, שסומן באינסטגרם כתוכן AI (חתוך)",
+   "url": "https://www.instagram.com/p/Dg5WFH2kTFk/"
+  }
  }
 ]
