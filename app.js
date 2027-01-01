@@ -22,7 +22,7 @@ function amountText(ing, f) {
   if (ing.dens && ing.unit === 'מ״ל') b += ', כ-' + gfmt(ing.qty * f * ing.dens) + ' גרם';
   return b;
 }
-function totalMin(r) { return (r.prepMin || 0) + (r.cookMin || 0); }
+function totalMin(r) { return (r.prepMin || 0) + (r.restMin || 0) + (r.cookMin || 0); }
 
 /* ---------- load ---------- */
 function load() {
@@ -131,7 +131,7 @@ function renderRecipe(id) {
   var ings = {}; r.sections.forEach(function (s) { s.items.forEach(function (i) { ings[i.id] = i; }); });
   var anyApprox = r.sections.some(function (s) { return s.items.some(function (i) { return i.approx; }); });
   app.innerHTML = '<a class="back" href="#/">← לכל המתכונים</a><h1 class="r-h1">' + esc(r.title) + '</h1>' +
-    '<p class="sub">' + esc([r.diet, r.meal, r.prepMin ? 'הכנה ' + r.prepMin + ' דק׳' : null, r.cookMin ? 'אפייה ' + r.cookMin + ' דק׳' : null].filter(Boolean).join(' · ')) + '</p>' +
+    '<p class="sub">' + esc([r.diet, r.meal, r.prepMin ? 'הכנה ' + r.prepMin + ' דק׳' : null, r.restMin ? 'התפחה ' + r.restMin + ' דק׳' : null, r.cookMin ? 'אפייה ' + r.cookMin + ' דק׳' : null].filter(Boolean).join(' · ')) + '</p>' +
     (r.photo ? '<figure class="photo"><img src="' + esc(r.photo.src) + '" alt="' + esc(r.photo.alt) + '">' +
       (r.photoCredit ? '<figcaption>תמונה: ' + (r.photoCredit.url ? '<a href="' + esc(safeUrl(r.photoCredit.url)) + '" target="_blank" rel="noopener">' + esc(r.photoCredit.text) + '</a>' : esc(r.photoCredit.text)) + '</figcaption>' : '') + '</figure>' : '') +
     '<div class="awake" id="awake" role="status"><video id="nsv" class="nosleep" muted loop playsinline aria-hidden="true" tabindex="-1"></video><span class="dot" id="adot"></span><span class="tx" id="atx">מפעיל נעילת מסך…</span><button type="button" class="chip" id="abtn">כבה</button></div>' +
